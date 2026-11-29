@@ -204,6 +204,17 @@
       <a href="https://mikhayl-encrypter.vercel.app"><b>🔐 Buka Aplikasi</b></a> · <a href="https://github.com/Mikhayl-05/Encrypter">Repository</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Mikhayl-05/game-pendekar">
+        <img src="assets/project-hutan-naga.svg" width="50%" alt="Hutan Naga: Pendekar vs Naga Neraka">
+      </a>
+      <p><b><a href="https://github.com/Mikhayl-05/game-pendekar">Hutan Naga: Pendekar vs Naga Neraka</a></b></p>
+      <p>Gim aksi bos-duel <em>pixel art 2D</em> bertema <b>Dark Fantasy</b> di browser &amp; PWA offline-first (60 FPS). Memadukan intro sinematik 19,5 detik, <b>2D Ray-Tracing</b>, shader <b>WebGL2</b> (refleksi air, HDR bloom, 5 <em>Sakuga Impact Frame</em>), 2 pejuang dengan 3 pusaka, serta duel <b>Naga Neraka 3 Fase</b>.</p>
+      <p><sub><code>React 19</code> · <code>TypeScript</code> · <code>WebGL2</code> · <code>2D Ray-Tracing</code> · <code>Web Audio API</code> · <code>PWA</code></sub></p>
+      <a href="https://pendekar.mikhayl.my.id"><b>🐉 Mainkan</b></a> · <a href="https://github.com/Mikhayl-05/game-pendekar">Repository</a>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -232,6 +243,8 @@
 ![HTML5](https://img.shields.io/badge/HTML5-B0214F?style=for-the-badge&logo=html5&logoColor=FFFFFF&labelColor=191F4C)
 ![CSS3](https://img.shields.io/badge/CSS3-367DA7?style=for-the-badge&logo=css&logoColor=FFFFFF&labelColor=191F4C)
 ![Vite](https://img.shields.io/badge/Vite-5B95B5?style=for-the-badge&logo=vite&logoColor=191F4C&labelColor=191F4C)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-367DA7?style=for-the-badge&logo=tailwindcss&logoColor=42D1E5&labelColor=191F4C)
+![WebGL2](https://img.shields.io/badge/WebGL2-B0214F?style=for-the-badge&logo=webgl&logoColor=FFFFFF&labelColor=191F4C)
 ![Node.js](https://img.shields.io/badge/Node.js-367DA7?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=191F4C)
 
 **AI, Pengolahan Citra &amp; Video**
@@ -293,7 +306,7 @@
 
 | Bidang | Fokus Eksplorasi |
 | :--- | :--- |
-| 🎮 **Game Dev** | Mekanik, cerita, dan level baru untuk *Ancient Merchant*. |
+| 🎮 **Game Dev** | Mekanik, cerita, dan level baru untuk *Ancient Merchant* serta ekspansi *Hutan Naga (Arc 1)*. |
 | 🧠 **AI Media** | Peningkatan citra, interpolasi video, dan computer vision. |
 | 🌐 **Web Interaktif** | Membangun UI responsif dan ekspresif di [mikhayl.my.id](https://mikhayl.my.id). |
 | 🐧 **Linux &amp; Keamanan** | Eksperimen terminal, otomasi sistem, dan dasar-dasar keamanan. |

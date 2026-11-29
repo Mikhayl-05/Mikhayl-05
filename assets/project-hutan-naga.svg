@@ -18,6 +18,10 @@
       <stop offset="60%" stop-color="#B7A762"/>
       <stop offset="100%" stop-color="#B0214F"/>
     </linearGradient>
+    <pattern id="hn-bayer" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#42D1E5" fill-opacity="0.16"/>
+      <rect x="4" y="4" width="2" height="2" fill="#42D1E5" fill-opacity="0.12"/>
+    </pattern>
     <clipPath id="hn-clip">
       <rect width="640" height="300" rx="20"/>
     </clipPath>
@@ -30,10 +34,11 @@
     <g transform="translate(344, 34)">
       <rect width="262" height="232" rx="14" fill="#131838" stroke="#367DA7" stroke-opacity="0.6" stroke-width="1.6"/>
 
-      <!-- Swaying 2D Ray-Traced Canopy Light Beam -->
-      <polygon points="34,0 92,0 138,210 56,210" fill="url(#hn-beam)">
+      <!-- Swaying 2D Ray-Traced Canopy Light Beam + Bayer Dither -->
+      <polygon points="34,0 92,0 138,186 56,186" fill="url(#hn-beam)">
         <animate attributeName="opacity" values="0.55;0.95;0.55" dur="4.2s" repeatCount="indefinite"/>
       </polygon>
+      <polygon points="34,0 92,0 138,186 56,186" fill="url(#hn-bayer)"/>
 
       <!-- Dragon Ember Aura -->
       <circle cx="190" cy="108" r="78" fill="url(#hn-fire)">
@@ -44,25 +49,38 @@
       <path d="M12 186V86l14-20v120zM240 186V68l12-16v134z" fill="#191F4C" opacity="0.9"/>
       <rect x="0" y="180" width="262" height="52" rx="8" fill="#191F4C"/>
 
-      <!-- Water Puddle Reflection Ripples -->
-      <ellipse cx="130" cy="193" rx="82" ry="6" fill="none" stroke="#42D1E5" stroke-width="1.5" opacity="0.65">
-        <animate attributeName="rx" values="68;94;68" dur="3s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.7;0.25;0.7" dur="3s" repeatCount="indefinite"/>
+      <!-- Hanging Segel Batu Cyan Trap -->
+      <g transform="translate(118, 0)">
+        <line x1="0" y1="0" x2="0" y2="20" stroke="#5B95B5" stroke-width="1.5" stroke-dasharray="3 2"/>
+        <polygon points="0,18 10,30 0,44 -10,30" fill="#2A4C6A" stroke="#42D1E5" stroke-width="1.5">
+          <animate attributeName="opacity" values="0.75;1;0.75" dur="2.4s" repeatCount="indefinite"/>
+        </polygon>
+      </g>
+
+      <!-- Water Puddle Reflection & Ripples -->
+      <ellipse cx="130" cy="193" rx="86" ry="7" fill="#191F4C" stroke="#42D1E5" stroke-width="1.5" opacity="0.7">
+        <animate attributeName="rx" values="70;96;70" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0.25;0.75" dur="3s" repeatCount="indefinite"/>
       </ellipse>
       <ellipse cx="176" cy="195" rx="40" ry="4" fill="none" stroke="#B0214F" stroke-width="1.4" opacity="0.75">
         <animate attributeName="rx" values="30;48;30" dur="2.6s" repeatCount="indefinite"/>
       </ellipse>
+      <!-- Sword & Flame Mirror Shimmer in Water -->
+      <line x1="68" y1="193" x2="76" y2="193" stroke="#42D1E5" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+      <line x1="166" y1="194" x2="188" y2="194" stroke="#B0214F" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
 
       <!-- Pedang Pusaka Cyan (Left of Duel) -->
-      <g transform="translate(72, 122) rotate(-14)">
-        <animateTransform attributeName="transform" type="translate" values="72 122; 72 116; 72 122" dur="3.4s" repeatCount="indefinite"/>
-        <polygon points="0,-58 6,-40 4,22 -4,22 -6,-40" fill="#42D1E5" stroke="#DED2D6" stroke-width="1"/>
-        <rect x="-15" y="22" width="30" height="5" rx="2.5" fill="#B7A762"/>
-        <rect x="-3" y="27" width="6" height="16" rx="2" fill="#2A4C6A"/>
-        <circle cx="0" cy="-20" r="14" fill="none" stroke="#42D1E5" stroke-width="1.2" opacity="0.7">
-          <animate attributeName="r" values="10;18;10" dur="2.2s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.2s" repeatCount="indefinite"/>
-        </circle>
+      <g transform="translate(72, 122)">
+        <g transform="rotate(-14)">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3.4s" repeatCount="indefinite" additive="sum"/>
+          <polygon points="0,-58 6,-40 4,22 -4,22 -6,-40" fill="#42D1E5" stroke="#DED2D6" stroke-width="1"/>
+          <rect x="-15" y="22" width="30" height="5" rx="2.5" fill="#B7A762"/>
+          <rect x="-3" y="27" width="6" height="16" rx="2" fill="#2A4C6A"/>
+          <circle cx="0" cy="-20" r="14" fill="none" stroke="#42D1E5" stroke-width="1.2" opacity="0.7">
+            <animate attributeName="r" values="10;18;10" dur="2.2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.2s" repeatCount="indefinite"/>
+          </circle>
+        </g>
       </g>
 
       <!-- Naga Neraka Silhouette & Glowing Eye (Right of Duel) -->
@@ -119,7 +137,7 @@
       <animate attributeName="width" values="110;260;110" dur="4.2s" repeatCount="indefinite"/>
     </rect>
 
-    <text x="34" y="246" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="11">React 19 · WebGL2 · Web Audio · PWA</text>
+    <text x="34" y="246" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="11">React 19 · TS · WebGL2 · Web Audio · PWA</text>
     <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.5" fill="none" stroke="#B0214F" stroke-opacity="0.38" stroke-width="1.5"/>
   </g>
 </svg>
