@@ -115,12 +115,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Web &amp; Pengalaman Interaktif</h3>
-      <p>Merancang antarmuka modern dengan <b>React, TypeScript, JavaScript, HTML/CSS, dan Vite</b>. Fokus pada detail UI, animasi halus, serta pengalaman pengguna yang hidup — seperti di <a href="https://mikhayl.my.id"><b>mikhayl.my.id</b></a>.</p>
+      <h3>🎮 Membuat Game Apapun</h3>
+      <p>Suka banget merancang dan membangun <b>game apapun</b> — mulai dari gim strategi ekonomi Nusantara sampai aksi <em>boss-duel</em> 2D <em>pixel art</em> dengan AI bos, sistem <em>parry</em>, shader WebGL2, dan audio prosedural.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🐧 Python, Linux &amp; Eksperimen</h3>
-      <p>Membangun skrip otomasi, tools desktop, dan eksplorasi sistem di <b>Linux</b> untuk memecahkan masalah sehari-hari maupun belajar cara kerja sistem lebih dalam.</p>
+      <h3>🌐 Web &amp; Pengalaman Interaktif</h3>
+      <p>Merancang antarmuka modern dengan <b>React, TypeScript, JavaScript, HTML/CSS, dan Vite</b>. Fokus pada detail UI, animasi halus, serta pengalaman pengguna yang hidup — seperti di <a href="https://mikhayl.my.id"><b>mikhayl.my.id</b></a>.</p>
     </td>
   </tr>
   <tr>
@@ -129,8 +129,8 @@
       <p>Eksperimen pemrosesan citra dan video berbasis AI: <b>image upscaling, video frame interpolation, computer vision, dan rekonstruksi pixel</b>.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 Desain, Foto &amp; Produksi Media</h3>
-      <p><b>Desain grafis, fotografi, videografi, video editing</b>, serta tata siaran langsung dengan <b>OBS Studio</b>. Kode bikin sesuatu bekerja; visual bikin sesuatu berkarakter.</p>
+      <h3>🐧 Linux, Python &amp; Produksi Media</h3>
+      <p>Membangun skrip otomasi, tools desktop di <b>Linux</b>, serta <b>desain grafis, fotografi, videografi, video editing, dan OBS Studio</b>. Kode bikin sesuatu bekerja; visual bikin sesuatu berkarakter.</p>
     </td>
   </tr>
 </table>
@@ -146,6 +146,34 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Mikhayl-05/game-pendekar">
+        <img src="assets/project-hutan-naga.svg" width="100%" alt="Hutan Naga — Pendekar vs Naga Neraka">
+      </a>
+      <br>
+      <b><a href="https://pendekar.mikhayl.my.id/">Hutan Naga: Pendekar vs Naga Neraka</a></b>
+      <br>
+      Game aksi <em>boss-duel</em> pixel art 2D bertema <em>Dark Fantasy</em> dengan intro sinematik <em>real-time</em>, pencahayaan <b>2D Ray-Tracing</b>, refleksi air &amp; bloom <b>WebGL2</b>, <b>5 gaya Sakuga Impact Frame</b>, 2 pejuang, 3 pusaka, dan Bos Naga Neraka 3 fase (PWA offline-first 60 FPS).
+      <br>
+      <sub><code>React 19</code> · <code>TypeScript</code> · <code>WebGL2</code> · <code>2D Ray-Tracing</code> · <code>Web Audio API</code></sub>
+      <br>
+      <a href="https://pendekar.mikhayl.my.id/"><b>🎮 Mainkan Sekarang</b></a> · <a href="https://github.com/Mikhayl-05/game-pendekar">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Mikhayl-05/game-project-dagang">
+        <img src="assets/project-ancient-merchant.svg" width="100%" alt="Ancient Merchant: Jejak Barter Nusantara">
+      </a>
+      <br>
+      <b><a href="https://barter.mikhayl.my.id">Ancient Merchant: Jejak Barter Nusantara</a></b>
+      <br>
+      Gim strategi barter berlatar pesisir Gorontalo dan Nusantara. Kelangkaan barang, biaya peluang, cuaca, dan kapal niaga membentuk tantangan dalam <b>20 level dan 6 bab</b>.
+      <br>
+      <sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>Express</code></sub>
+      <br>
+      <a href="https://barter.mikhayl.my.id"><b>🎮 Mainkan</b></a> · <a href="https://github.com/Mikhayl-05/game-project-dagang">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Mikhayl-05/Portofolio">
         <img src="assets/project-portfolio.svg" width="100%" alt="mikhayl.my.id — Personal Portfolio">
       </a>
@@ -159,17 +187,17 @@
       <a href="https://mikhayl.my.id"><b>🌐 Kunjungi Website</b></a> · <a href="https://github.com/Mikhayl-05/Portofolio">Repository</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/game-project-dagang">
-        <img src="assets/project-ancient-merchant.svg" width="100%" alt="Ancient Merchant: Jejak Barter Nusantara">
+      <a href="https://github.com/Mikhayl-05/Encrypter">
+        <img src="assets/project-encrypter.svg" width="100%" alt="Mikhayl Encrypter — AES-256-GCM">
       </a>
       <br>
-      <b><a href="https://github.com/Mikhayl-05/game-project-dagang">Ancient Merchant: Jejak Barter Nusantara</a></b>
+      <b><a href="https://mikhayl-encrypter.vercel.app">Mikhayl Encrypter</a></b>
       <br>
-      Gim strategi barter berlatar pesisir Gorontalo dan Nusantara. Kelangkaan barang, biaya peluang, cuaca, dan kapal niaga membentuk tantangan dalam <b>20 level dan 6 bab</b>.
+      Aplikasi enkripsi teks langsung di browser dengan AES-256-GCM / AES-128-GCM serta sandi klasik. Memanfaatkan Web Crypto API dan PBKDF2-SHA-256 tanpa mengirim data ke server.
       <br>
-      <sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>Express</code></sub>
+      <sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Web Crypto API</code></sub>
       <br>
-      <a href="https://barter.mikhayl.my.id"><b>🎮 Mainkan</b></a> · <a href="https://github.com/Mikhayl-05/game-project-dagang">Repository</a>
+      <a href="https://mikhayl-encrypter.vercel.app"><b>🔐 Buka Aplikasi</b></a> · <a href="https://github.com/Mikhayl-05/Encrypter">Repository</a>
     </td>
   </tr>
   <tr>
@@ -201,31 +229,25 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/Pixortify">
-        <img src="assets/project-pixortify.svg" width="100%" alt="Pixortify — Pixel Rearrangement">
-      </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/Pixortify">Pixortify</a></b>
-      <br>
-      Eksperimen <em>Pixel Rearrangement Image Reconstruction</em>: menyusun ulang posisi pixel sebagai permutasi untuk mendekati gambar target, lengkap dengan metrik MSE, PSNR, dan SSIM.
-      <br>
-      <sub><code>Python</code> · <code>NumPy</code> · <code>SciPy</code> · <code>PRIR</code></sub>
-      <br>
-      <a href="https://github.com/Mikhayl-05/Pixortify">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/Encrypter">
-        <img src="assets/project-encrypter.svg" width="100%" alt="Mikhayl Encrypter — AES-256-GCM">
-      </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/Encrypter">Mikhayl Encrypter</a></b>
-      <br>
-      Aplikasi enkripsi teks langsung di browser dengan AES-256-GCM / AES-128-GCM serta sandi klasik. Memanfaatkan Web Crypto API dan PBKDF2-SHA-256 tanpa mengirim data ke server.
-      <br>
-      <sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Web Crypto API</code></sub>
-      <br>
-      <a href="https://mikhayl-encrypter.vercel.app"><b>🔐 Buka Aplikasi</b></a> · <a href="https://github.com/Mikhayl-05/Encrypter">Repository</a>
+    <td colspan="2" valign="top">
+      <table>
+        <tr>
+          <td width="48%" valign="middle">
+            <a href="https://github.com/Mikhayl-05/Pixortify">
+              <img src="assets/project-pixortify.svg" width="100%" alt="Pixortify — Pixel Rearrangement">
+            </a>
+          </td>
+          <td width="52%" valign="middle">
+            <b><a href="https://github.com/Mikhayl-05/Pixortify">Pixortify — Pixel Rearrangement Image Reconstruction</a></b>
+            <br><br>
+            Eksperimen rekonstruksi gambar dengan menyusun ulang posisi pixel sebagai permutasi untuk mendekati gambar target. Dilengkapi berbagai mode pencocokan serta evaluasi metrik kualitas citra <b>MSE, PSNR, dan SSIM</b>.
+            <br><br>
+            <sub><code>Python</code> · <code>NumPy</code> · <code>SciPy</code> · <code>PRIR</code></sub>
+            <br><br>
+            <a href="https://github.com/Mikhayl-05/Pixortify"><b>📦 Lihat Repository</b></a>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
@@ -304,7 +326,7 @@
       <table>
         <tr>
           <td>🎮 <b>Game Dev</b></td>
-          <td>Mekanik, cerita, dan level baru untuk <em>Ancient Merchant</em>.</td>
+          <td>Ekspansi <em>Hutan Naga</em> (Metroidvania Arc 1) &amp; level baru <em>Ancient Merchant</em>.</td>
         </tr>
         <tr>
           <td>🧠 <b>AI Media</b></td>
