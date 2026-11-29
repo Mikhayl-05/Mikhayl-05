@@ -99,7 +99,7 @@
       <sub><b><code>03 // GAYA LINEART</code></b> — Garis tegas, simpel, santai.</sub>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="assets/anime-4.jpg" width="56%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus">
+      <img src="assets/anime-4.jpg" width="100%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus">
       <br>
       <sub><b><code>04 // FOKUS KANVAS</code></b> — Melihat detail dalam batasnya.</sub>
     </td>
