@@ -40,7 +40,7 @@
       </blockquote>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="assets/mikhayl-photo.png" width="100%" alt="Foto Profil Mikhayl">
+      <img src="assets/mikhayl-photo.png" width="220" alt="Foto Profil Mikhayl">
       <br>
       <sub><code>MIKHAYL // JAKARTA · PELAJAR</code></sub>
     </td>
@@ -81,25 +81,25 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <img src="assets/anime-1.jpg" width="100%" alt="Visual Moodboard 01 — Crimson &amp; Glitch">
       <br>
       <sub><b><code>01 // EKSPRESI</code></b> — Kontras tajam &amp; energi visual.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-2.jpg" width="100%" alt="Visual Moodboard 02 — Bold Lineart">
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/anime-3.jpg" width="100%" alt="Visual Moodboard 03 — Midnight Glow">
       <br>
-      <sub><b><code>02 // GAYA LINEART</code></b> — Garis tegas, simpel, santai.</sub>
+      <sub><b><code>02 // MODE MALAM</code></b> — Teman ngulik di balik layar.</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-3.jpg" width="100%" alt="Visual Moodboard 03 — Midnight Glow">
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/anime-2.jpg" width="100%" alt="Visual Moodboard 02 — Bold Lineart">
       <br>
-      <sub><b><code>03 // MODE MALAM</code></b> — Teman ngulik di balik layar.</sub>
+      <sub><b><code>03 // GAYA LINEART</code></b> — Garis tegas, simpel, santai.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-4.jpg" width="100%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus">
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/anime-4.jpg" width="56%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus">
       <br>
       <sub><b><code>04 // FOKUS KANVAS</code></b> — Melihat detail dalam batasnya.</sub>
     </td>
@@ -149,26 +149,18 @@
       <a href="https://github.com/Mikhayl-05/Portofolio">
         <img src="assets/project-portfolio.svg" width="100%" alt="mikhayl.my.id — Personal Portfolio">
       </a>
-      <br>
-      <b><a href="https://mikhayl.my.id">Personal Portfolio (mikhayl.my.id)</a></b>
-      <br>
-      Web portofolio interaktif React 19 + Vite dengan theme system, music player, 3D flip cards, terminal Linux simulasi, mode Matrix, mini-game Snake, achievements, dan guestbook Supabase.
-      <br>
-      <sub><code>React 19</code> · <code>Vite</code> · <code>GitHub REST API</code> · <code>Supabase</code></sub>
-      <br>
+      <p><b><a href="https://mikhayl.my.id">Personal Portfolio (mikhayl.my.id)</a></b></p>
+      <p>Web portofolio interaktif React 19 + Vite dengan theme system, music player, 3D flip cards, terminal Linux simulasi, mode Matrix, mini-game Snake, achievements, dan guestbook Supabase.</p>
+      <p><sub><code>React 19</code> · <code>Vite</code> · <code>GitHub REST API</code> · <code>Supabase</code></sub></p>
       <a href="https://mikhayl.my.id"><b>🌐 Kunjungi Website</b></a> · <a href="https://github.com/Mikhayl-05/Portofolio">Repository</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mikhayl-05/game-project-dagang">
         <img src="assets/project-ancient-merchant.svg" width="100%" alt="Ancient Merchant: Jejak Barter Nusantara">
       </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/game-project-dagang">Ancient Merchant: Jejak Barter Nusantara</a></b>
-      <br>
-      Gim strategi barter berlatar pesisir Gorontalo dan Nusantara. Kelangkaan barang, biaya peluang, cuaca, dan kapal niaga membentuk tantangan dalam <b>20 level dan 6 bab</b>.
-      <br>
-      <sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>Express</code></sub>
-      <br>
+      <p><b><a href="https://github.com/Mikhayl-05/game-project-dagang">Ancient Merchant: Jejak Barter Nusantara</a></b></p>
+      <p>Gim strategi barter berlatar pesisir Gorontalo dan Nusantara. Kelangkaan barang, biaya peluang, cuaca, dan kapal niaga membentuk tantangan dalam <b>20 level dan 6 bab</b>.</p>
+      <p><sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>Express</code></sub></p>
       <a href="https://barter.mikhayl.my.id"><b>🎮 Mainkan</b></a> · <a href="https://github.com/Mikhayl-05/game-project-dagang">Repository</a>
     </td>
   </tr>
@@ -177,26 +169,18 @@
       <a href="https://github.com/Mikhayl-05/Gantengs">
         <img src="assets/project-gantengs.svg" width="100%" alt="Gantengs — AI Image Upscaler">
       </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/Gantengs">Gantengs</a></b>
-      <br>
-      AI image upscaler berbasis Real-ESRGAN untuk meningkatkan resolusi foto rendah menjadi tajam dengan model <code>x4plus</code> untuk foto dan <code>x4plus-anime</code> untuk ilustrasi 2D.
-      <br>
-      <sub><code>Python</code> · <code>Real-ESRGAN</code> · <code>NCNN Vulkan</code></sub>
-      <br>
+      <p><b><a href="https://github.com/Mikhayl-05/Gantengs">Gantengs</a></b></p>
+      <p>AI image upscaler berbasis Real-ESRGAN untuk meningkatkan resolusi foto rendah menjadi tajam dengan model <code>x4plus</code> untuk foto dan <code>x4plus-anime</code> untuk ilustrasi 2D.</p>
+      <p><sub><code>Python</code> · <code>Real-ESRGAN</code> · <code>NCNN Vulkan</code></sub></p>
       <a href="https://github.com/Mikhayl-05/Gantengs">Repository</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mikhayl-05/FrameFlow">
         <img src="assets/project-frameflow.svg" width="100%" alt="FrameFlow — AI Video Frame Interpolation">
       </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/FrameFlow">FrameFlow</a></b>
-      <br>
-      GUI AI video frame interpolation berbasis Practical-RIFE untuk membuat gerakan video lebih mulus, lengkap dengan multiplier FPS, preview, progress tracker, dan penggabungan audio via FFmpeg.
-      <br>
-      <sub><code>Python</code> · <code>CUDA</code> · <code>CustomTkinter</code> · <code>FFmpeg</code></sub>
-      <br>
+      <p><b><a href="https://github.com/Mikhayl-05/FrameFlow">FrameFlow</a></b></p>
+      <p>GUI AI video frame interpolation berbasis Practical-RIFE untuk membuat gerakan video lebih mulus, lengkap dengan multiplier FPS, preview, progress tracker, dan penggabungan audio via FFmpeg.</p>
+      <p><sub><code>Python</code> · <code>CUDA</code> · <code>CustomTkinter</code> · <code>FFmpeg</code></sub></p>
       <a href="https://github.com/Mikhayl-05/FrameFlow">Repository</a>
     </td>
   </tr>
@@ -205,26 +189,18 @@
       <a href="https://github.com/Mikhayl-05/Pixortify">
         <img src="assets/project-pixortify.svg" width="100%" alt="Pixortify — Pixel Rearrangement">
       </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/Pixortify">Pixortify</a></b>
-      <br>
-      Eksperimen <em>Pixel Rearrangement Image Reconstruction</em>: menyusun ulang posisi pixel sebagai permutasi untuk mendekati gambar target, lengkap dengan metrik MSE, PSNR, dan SSIM.
-      <br>
-      <sub><code>Python</code> · <code>NumPy</code> · <code>SciPy</code> · <code>PRIR</code></sub>
-      <br>
+      <p><b><a href="https://github.com/Mikhayl-05/Pixortify">Pixortify</a></b></p>
+      <p>Eksperimen <em>Pixel Rearrangement Image Reconstruction</em>: menyusun ulang posisi pixel sebagai permutasi untuk mendekati gambar target, lengkap dengan metrik MSE, PSNR, dan SSIM.</p>
+      <p><sub><code>Python</code> · <code>NumPy</code> · <code>SciPy</code> · <code>PRIR</code></sub></p>
       <a href="https://github.com/Mikhayl-05/Pixortify">Repository</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mikhayl-05/Encrypter">
         <img src="assets/project-encrypter.svg" width="100%" alt="Mikhayl Encrypter — AES-256-GCM">
       </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/Encrypter">Mikhayl Encrypter</a></b>
-      <br>
-      Aplikasi enkripsi teks langsung di browser dengan AES-256-GCM / AES-128-GCM serta sandi klasik. Memanfaatkan Web Crypto API dan PBKDF2-SHA-256 tanpa mengirim data ke server.
-      <br>
-      <sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Web Crypto API</code></sub>
-      <br>
+      <p><b><a href="https://github.com/Mikhayl-05/Encrypter">Mikhayl Encrypter</a></b></p>
+      <p>Aplikasi enkripsi teks langsung di browser dengan AES-256-GCM / AES-128-GCM serta sandi klasik. Memanfaatkan Web Crypto API dan PBKDF2-SHA-256 tanpa mengirim data ke server.</p>
+      <p><sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Web Crypto API</code></sub></p>
       <a href="https://mikhayl-encrypter.vercel.app"><b>🔐 Buka Aplikasi</b></a> · <a href="https://github.com/Mikhayl-05/Encrypter">Repository</a>
     </td>
   </tr>
@@ -254,7 +230,7 @@
 ![React](https://img.shields.io/badge/React-2A4C6A?style=for-the-badge&logo=react&logoColor=42D1E5&labelColor=191F4C)
 ![Next.js](https://img.shields.io/badge/Next.js-191F4C?style=for-the-badge&logo=nextdotjs&logoColor=DED2D6)
 ![HTML5](https://img.shields.io/badge/HTML5-B0214F?style=for-the-badge&logo=html5&logoColor=FFFFFF&labelColor=191F4C)
-![CSS3](https://img.shields.io/badge/CSS3-367DA7?style=for-the-badge&logo=css3&logoColor=FFFFFF&labelColor=191F4C)
+![CSS3](https://img.shields.io/badge/CSS3-367DA7?style=for-the-badge&logo=css&logoColor=FFFFFF&labelColor=191F4C)
 ![Vite](https://img.shields.io/badge/Vite-5B95B5?style=for-the-badge&logo=vite&logoColor=191F4C&labelColor=191F4C)
 ![Node.js](https://img.shields.io/badge/Node.js-367DA7?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=191F4C)
 
@@ -275,7 +251,7 @@
 ![Linux](https://img.shields.io/badge/Linux-191F4C?style=for-the-badge&logo=linux&logoColor=B7A762)
 ![Git](https://img.shields.io/badge/Git-2A4C6A?style=for-the-badge&logo=git&logoColor=42D1E5&labelColor=191F4C)
 ![Figma](https://img.shields.io/badge/Figma-B0214F?style=for-the-badge&logo=figma&logoColor=FFFFFF&labelColor=191F4C)
-![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-367DA7?style=for-the-badge&logo=affinitydesigner&logoColor=FFFFFF&labelColor=191F4C)
+![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-367DA7?style=for-the-badge&logoColor=FFFFFF&labelColor=191F4C)
 ![OBS Studio](https://img.shields.io/badge/OBS_Studio-2A4C6A?style=for-the-badge&logo=obsstudio&logoColor=DED2D6&labelColor=191F4C)
 ![Supabase](https://img.shields.io/badge/Supabase-367DA7?style=for-the-badge&logo=supabase&logoColor=42D1E5&labelColor=191F4C)
 ![Nginx](https://img.shields.io/badge/Nginx-5B95B5?style=for-the-badge&logo=nginx&logoColor=191F4C&labelColor=191F4C)
@@ -288,40 +264,39 @@
 
 ## `06` ◇ Sisi Kreatif &amp; Fokus Eksplorasi
 
+### 🎬 Di Balik Layar &amp; Visual
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 Di Balik Layar &amp; Visual</h3>
-      <ul>
-        <li><b>Fotografi &amp; Videografi</b> — mengulik framing, komposisi, pencahayaan, dan <em>visual storytelling</em>.</li>
-        <li><b>Produksi Media</b> — aktif di tim media kreatif, khususnya sinematografi dan dokumentasi kegiatan.</li>
-        <li><b>Video Editing &amp; Desain Grafis</b> — merangkai ritme visual, warna, dan tata letak agar punya karakter.</li>
-        <li><b>Live Streaming</b> — menyiapkan siaran lewat <b>OBS Studio</b> dan berbagi pengaturannya ke teman-teman.</li>
-      </ul>
+      <b>📷 Fotografi &amp; Videografi</b>
+      <p>Mengulik <em>framing</em>, komposisi, pencahayaan, dan <em>visual storytelling</em>.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 Arah Eksplorasi Saat Ini</h3>
-      <table>
-        <tr>
-          <td>🎮 <b>Game Dev</b></td>
-          <td>Mekanik, cerita, dan level baru untuk <em>Ancient Merchant</em>.</td>
-        </tr>
-        <tr>
-          <td>🧠 <b>AI Media</b></td>
-          <td>Peningkatan citra, interpolasi video, dan computer vision.</td>
-        </tr>
-        <tr>
-          <td>🌐 <b>Web Interaktif</b></td>
-          <td>Membangun UI yang responsif dan ekspresif di <a href="https://mikhayl.my.id">mikhayl.my.id</a>.</td>
-        </tr>
-        <tr>
-          <td>🐧 <b>Linux &amp; Keamanan</b></td>
-          <td>Eksperimen terminal, otomasi sistem, dan dasar-dasar keamanan.</td>
-        </tr>
-      </table>
+      <b>🎥 Produksi Media</b>
+      <p>Aktif di tim media kreatif, khususnya sinematografi dan dokumentasi kegiatan.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎞️ Video Editing &amp; Desain Grafis</b>
+      <p>Merangkai ritme visual, warna, dan tata letak agar punya karakter.</p>
+    </td>
+    <td width="50%" valign="top">
+      <b>📡 Live Streaming</b>
+      <p>Menyiapkan siaran lewat <b>OBS Studio</b> dan berbagi pengaturannya ke teman-teman.</p>
     </td>
   </tr>
 </table>
+
+### 🧭 Arah Eksplorasi Saat Ini
+
+| Bidang | Fokus Eksplorasi |
+| :--- | :--- |
+| 🎮 **Game Dev** | Mekanik, cerita, dan level baru untuk *Ancient Merchant*. |
+| 🧠 **AI Media** | Peningkatan citra, interpolasi video, dan computer vision. |
+| 🌐 **Web Interaktif** | Membangun UI responsif dan ekspresif di [mikhayl.my.id](https://mikhayl.my.id). |
+| 🐧 **Linux &amp; Keamanan** | Eksperimen terminal, otomasi sistem, dan dasar-dasar keamanan. |
 
 <p align="center">
   <img src="assets/section-divider.svg" width="100%" alt="">
@@ -330,20 +305,24 @@
 ## `07` ◉ Telemetri &amp; Aktivitas GitHub
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Mikhayl-05&show_icons=true&hide_title=true&hide_border=true&bg_color=191F4C&title_color=42D1E5&icon_color=B7A762&text_color=DED2D6&ring_color=367DA7" alt="Statistik GitHub Mikhayl" width="51%">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mikhayl-05&layout=compact&hide_border=true&bg_color=191F4C&title_color=42D1E5&text_color=DED2D6" alt="Bahasa Teratas Mikhayl" width="38%">
+  <img src="https://github-stats-extended.vercel.app/api?username=Mikhayl-05&show_icons=true&hide_title=true&hide_border=true&bg_color=191F4C&title_color=42D1E5&icon_color=B7A762&text_color=DED2D6&ring_color=367DA7" alt="Statistik GitHub Mikhayl" width="56%">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mikhayl-05&layout=compact&hide_border=true&bg_color=191F4C&title_color=42D1E5&text_color=DED2D6" alt="Bahasa Teratas Mikhayl" width="36%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mikhayl-05&hide_border=true&background=191F4C&ring=42D1E5&fire=B0214F&currStreakLabel=42D1E5&sideLabels=DED2D6&dates=5B95B5&currStreakNum=FFFFFF&sideNums=DED2D6" alt="GitHub Streak Mikhayl" width="70%">
+  <img src="https://streak-stats.demolab.com/?user=Mikhayl-05&hide_border=true&background=191F4C&ring=42D1E5&fire=B0214F&currStreakLabel=42D1E5&sideLabels=DED2D6&dates=5B95B5&currStreakNum=FFFFFF&sideNums=DED2D6" alt="GitHub Streak Mikhayl" width="68%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Mikhayl-05&icon=4&color=42D1E5" alt="Penghitung Kunjungan Profil">
+  <img src="https://komarev.com/ghpvc/?username=Mikhayl-05&label=KUNJUNGAN%20PROFIL&color=367DA7&style=for-the-badge" alt="Penghitung Kunjungan Profil">
 </p>
 
 <p align="center">
@@ -360,7 +339,7 @@
   <a href="https://mikhayl.my.id"><img src="https://img.shields.io/badge/WEBSITE-MIKHAYL.MY.ID-367DA7?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=191F4C" alt="mikhayl.my.id"></a>
   <a href="https://github.com/Mikhayl-05"><img src="https://img.shields.io/badge/GITHUB-MIKHAYL--05-2A4C6A?style=for-the-badge&logo=github&logoColor=42D1E5&labelColor=191F4C" alt="GitHub"></a>
   <a href="https://instagram.com/mhmyl_"><img src="https://img.shields.io/badge/INSTAGRAM-@MHMYL__-B0214F?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=191F4C" alt="Instagram"></a>
-  <a href="mailto:muhammadyusuflauma109@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MUHAMMADYUSUFLAUMA109@GMAIL.COM-B7A762?style=for-the-badge&logo=gmail&logoColor=191F4C&labelColor=191F4C" alt="Email"></a>
+  <a href="mailto:muhammadyusuflauma109@gmail.com"><img src="https://img.shields.io/badge/EMAIL-HUBUNGI-B7A762?style=for-the-badge&logo=gmail&logoColor=191F4C&labelColor=191F4C" alt="Email"></a>
 </p>
 
 <p align="center">
