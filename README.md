@@ -12,7 +12,7 @@
 
 ## ✦ Tentang Mikhayl
 
-<img align="right" width="235" src="assets/anime-mascot.svg" alt="Original anime-style digital creator mascot">
+<img align="right" width="235" src="assets/anime-mascot.png" alt="Original anime-style digital creator mascot">
 
 Halo! Aku **Mikhayl** — seorang pelajar, *creative developer*, dan *digital creator*. Aku suka mengulik teknologi, mencoba ide baru, lalu mengubahnya menjadi sesuatu yang bisa digunakan atau dinikmati orang lain.
 
