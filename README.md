@@ -1,157 +1,84 @@
 <div align="center">
-
-<img src="assets/hero-banner.svg" alt="Mikhayl — Creative Developer, AI Experimenter, Digital Creator. Tagline: Mengubah rasa ingin tahu menjadi pengalaman digital yang kreatif." width="100%">
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-367DA7?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-eta-eight-75.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-191F4C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mikhayl-05)
-
+<img src="assets/hero-banner.svg" width="100%" alt="Mikhayl — Creative Developer dan Digital Creator">
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=15&duration=2600&pause=750&color=42D1E5&center=true&vCenter=true&width=760&lines=Creative+Developer+%E2%80%A2+Digital+Creator;Python+%26+AI+Experiments;Web+%26+Visual+Experiences;Build+%C2%B7+Explore+%C2%B7+Create" width="100%" alt="Creative Developer · Digital Creator">
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-367DA7?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-eta-eight-75.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-191F4C?style=for-the-badge&logo=github&logoColor=42D1E5)](https://github.com/Mikhayl-05)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-B0214F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhmyl_)
 </div>
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
 ## 01 · Tentang Mikhayl
+Halo! Aku **Mikhayl** — seorang pelajar, *creative developer*, dan *digital creator* yang suka mengulik teknologi, mencoba ide baru, lalu mengubahnya menjadi sesuatu yang bisa digunakan atau dinikmati orang lain.
 
-<table>
-<tr>
-<td width="60%" valign="top">
+Aku tertarik pada persimpangan **software, AI, dan kreativitas visual**. Kadang bentuknya aplikasi web interaktif, eksperimen pemrosesan gambar dan video, atau game dengan dunia serta mekaniknya sendiri.
 
-Halo! Aku **Mikhayl** — seorang pelajar, *creative developer*, dan *digital creator* yang senang mengeksplorasi teknologi serta bereksperimen dengan ide-ide baru.
+Di luar coding, aku menikmati **desain grafis, fotografi, videografi, video editing, dan produksi media**. Ketertarikan pada Linux dan eksplorasi teknologi ikut membentuk rasa ingin tahuku. Aku juga suka game eksplorasi, cerita fantasi, dan musik.
 
-Aku menikmati proses membangun aplikasi interaktif, mengembangkan proyek berbasis Python dan AI, mengeksplorasi web development, serta menggabungkan teknologi dengan kreativitas visual.
-
-Di luar coding, aku juga tertarik pada *graphic design*, fotografi, videografi, produksi media, dan *visual storytelling*. Bagiku, membuat sesuatu bukan hanya tentang memastikan semuanya berjalan, tetapi juga tentang menciptakan pengalaman yang menarik, terasa matang, dan menyenangkan digunakan.
-
-</td>
-<td width="40%" valign="top">
-
-**What drives me**
-
-🔭 &nbsp;**Build** — merangkai ide jadi aplikasi yang nyata
-🧪 &nbsp;**Explore** — mencoba AI, web, dan automasi
-🎨 &nbsp;**Create** — menyatukan kode dengan visual storytelling
-
-> Status saat dokumen ini disusun: **Student** *(sesuai yang tercantum di portfolio — harap dikonfirmasi ulang bila sudah berubah)*.
-
-</td>
-</tr>
-</table>
-
-Sebagian besar proyek yang ditampilkan di README ini lahir dari rasa penasaran: ingin tahu bagaimana sebuah model AI meningkatkan resolusi gambar, ingin tahu bagaimana enkripsi bekerja di balik layar, atau sekadar ingin membuat portofolio yang terasa hidup, bukan statis. Pendekatannya santai tapi serius — banyak belajar sambil praktik langsung, sering berdiskusi dengan AI untuk mempercepat iterasi, dan tidak ragu merombak ulang sesuatu kalau hasilnya belum terasa pas.
+| BUILD | EXPLORE | CREATE |
+|---|---|---|
+| Merancang aplikasi, tools, dan pengalaman web. | Menguji ide lewat AI, pemrosesan media, dan eksperimen teknologi. | Menggabungkan kode, desain, gambar, video, dan storytelling. |
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
 ## 02 · Ruang Eksplorasi
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Software & Web Development
-Membangun aplikasi web dan pengalaman interaktif dengan React, JavaScript/TypeScript, HTML, CSS, dan Vite.
-
-### 🐍 Python & Automation
-Eksperimen dengan Python untuk pemrosesan media dan automasi — mulai dari pengolahan gambar hingga video.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 AI & Computer Vision
-Eksperimen *image enhancement*, *video frame interpolation*, dan pengolahan citra digital berbasis AI.
-
-### 🎬 Creative & Visual Production
-Graphic design, fotografi, videografi, video editing, serta *live streaming* dengan OBS Studio.
-
-</td>
-</tr>
-</table>
-
-Keempat ruang eksplorasi ini jarang berdiri sendiri-sendiri. Dalam praktiknya, sebuah proyek sering menggabungkan lebih dari satu — misalnya portofolio pribadi yang memadukan React di sisi *frontend*, integrasi API GitHub di sisi *backend* ringan, sekaligus sentuhan desain visual dan *easter egg* interaktif yang butuh kepekaan storytelling. Begitu juga eksperimen seperti Gantengs dan FrameFlow, yang berangkat dari ketertarikan pada AI dan pemrosesan media, tetapi tetap mempertimbangkan bagaimana hasilnya "terasa" ketika digunakan.
+- **Web & Interactive Development** — membangun antarmuka menggunakan JavaScript, React, HTML, CSS, dan Vite.
+- **Python & Problem Solving** — membuat aplikasi desktop dan bereksperimen dengan pemrosesan gambar, video, serta algoritma.
+- **AI & Digital Imaging** — mengeksplorasi AI image upscaling, *video frame interpolation*, computer vision, dan rekonstruksi gambar.
+- **Visual & Media Production** — desain grafis, fotografi, videografi, editing, komposisi visual, serta live streaming dengan OBS Studio.
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
 ## 03 · Karya Unggulan
-
-> Showcase berikut menampilkan repository publik yang paling merepresentasikan perjalanan Mikhayl sebagai *creative developer*. Thumbnail adalah ilustrasi SVG orisinal, bukan tangkapan layar langsung dari aplikasi.
+Ilustrasi kartu dibuat khusus untuk README ini; ilustrasi tersebut bukan screenshot antarmuka aplikasi.
 
 <table>
 <tr>
-<td width="50%">
-<img src="assets/project-portofolio.svg" width="100%" alt="Ilustrasi abstrak proyek Personal Portfolio">
-
-**Personal Portfolio**
-Portofolio pribadi yang dimigrasi dari HTML/CSS/Vanilla JS ke **React 19 + Vite**, lengkap dengan preloader, sistem tema dark/light, music player dengan visualizer, *3D flip cards*, integrasi GitHub API secara *live*, simulasi terminal Linux, mode Matrix, mini-game Snake, serta guestbook berbasis Supabase.
-
-`React 19` `Vite` `Supabase` `Tailwind`
-
-[🔗 Lihat Repository](https://github.com/Mikhayl-05/Portofolio) · [🌐 Live Demo](https://portofolio-eta-eight-75.vercel.app)
-
+<td width="50%" valign="top">
+<img src="assets/project-ancient-merchant.svg" width="100%" alt="Ancient Merchant">
+### Ancient Merchant: Jejak Barter Nusantara
+Gim strategi-teka-teki barter bernuansa pesisir Gorontalo dan Nusantara. Pemain mempertimbangkan kelangkaan, biaya peluang, cuaca, dan kedatangan kapal niaga. Repository menggambarkan perjalanan **20 level dalam 6 bab**.
+HTML · CSS · JavaScript · Node.js · Express
+[Repository](https://github.com/Mikhayl-05/game-project-dagang) · [Mainkan](https://barter.mikhayl.my.id)
 </td>
-<td width="50%">
-<img src="assets/project-game-dagang.svg" width="100%" alt="Ilustrasi abstrak proyek Game Project Dagang">
-
-**Game Project Dagang**
-Web game 2D yang sedang dikembangkan, dengan struktur proyek berbasis `index.html`, `server.js`, dan folder `assets` — ditandai dengan topik `game` dan `game-2d` pada repository. Detail gameplay lebih lanjut masih perlu dikonfirmasi langsung oleh pemilik repo.
-
-`JavaScript` `Node.js` `Web Game 2D`
-
-[🔗 Lihat Repository](https://github.com/Mikhayl-05/game-project-dagang) · [🌐 Live Demo](https://barter.mikhayl.my.id)
-
+<td width="50%" valign="top">
+<img src="assets/project-portfolio.svg" width="100%" alt="Personal Portfolio">
+### Personal Portfolio
+Website portfolio interaktif berbasis **React 19 + Vite** dengan theme system, music player, 3D flip cards, project showcase, GitHub REST API, terminal Linux simulasi, Matrix mode, Snake mini-game, achievement, dan guestbook Supabase.
+React · JavaScript · Vite · Supabase
+[Repository](https://github.com/Mikhayl-05/Portofolio) · [Live Portfolio](https://portofolio-eta-eight-75.vercel.app)
 </td>
 </tr>
 <tr>
-<td width="50%">
-<img src="assets/project-gantengs.svg" width="100%" alt="Ilustrasi abstrak proyek Gantengs">
-
-**Gantengs**
-Eksperimen *AI image upscaling* berbasis Python, memanfaatkan **Real-ESRGAN** untuk meningkatkan resolusi foto beresolusi rendah.
-
-`Python` `Real-ESRGAN` `AI Upscaling`
-
-[🔗 Lihat Repository](https://github.com/Mikhayl-05/Gantengs)
-
-<sub>⚠️ Implementasi detail (varian model, dependensi) belum dapat diverifikasi ulang secara menyeluruh pada audit ini — mohon konfirmasi pemilik.</sub>
-
+<td width="50%" valign="top">
+<img src="assets/project-gantengs.svg" width="100%" alt="Gantengs">
+### Gantengs
+Aplikasi **AI image upscaler** menggunakan Real-ESRGAN. Model x4plus ditujukan untuk foto dan objek dunia nyata, sedangkan x4plus-anime untuk ilustrasi 2D.
+Real-ESRGAN · NCNN Vulkan · Image Processing
+[Repository](https://github.com/Mikhayl-05/Gantengs)
 </td>
-<td width="50%">
-<img src="assets/project-frameflow.svg" width="100%" alt="Ilustrasi abstrak proyek FrameFlow">
-
-**FrameFlow**
-GUI pemrosesan video berbasis *frame interpolation*, terinspirasi dari pendekatan **Practical-RIFE**, untuk menghasilkan transisi gerakan video yang lebih halus.
-
-`Python` `Frame Interpolation`
-
-[🔗 Lihat Repository](https://github.com/Mikhayl-05/FrameFlow)
-
-<sub>⚠️ Detail penggunaan CUDA/FFmpeg belum dapat diverifikasi ulang secara menyeluruh pada audit ini — mohon konfirmasi pemilik.</sub>
-
+<td width="50%" valign="top">
+<img src="assets/project-frameflow.svg" width="100%" alt="FrameFlow">
+### FrameFlow
+GUI **AI video frame interpolation** berbasis Practical-RIFE, dengan pilihan multiplier FPS, preview, progress tracker, dan penggabungan audio melalui FFmpeg.
+Python · Practical-RIFE · CUDA · CustomTkinter · FFmpeg
+[Repository](https://github.com/Mikhayl-05/FrameFlow)
 </td>
 </tr>
 <tr>
-<td width="50%">
-<img src="assets/project-pixortify.svg" width="100%" alt="Ilustrasi abstrak proyek Pixortify">
-
-**Pixortify**
-Eksperimen *pixel rearrangement* / rekonstruksi gambar menggunakan Python, dengan pendekatan *matching engine* dan *quality metrics*.
-
-`Python` `Image Reconstruction`
-
-[🔗 Lihat Repository](https://github.com/Mikhayl-05/Pixortify)
-
-<sub>⚠️ Detail dependensi (NumPy/SciPy) belum dapat diverifikasi ulang secara menyeluruh pada audit ini — mohon konfirmasi pemilik.</sub>
-
+<td width="50%" valign="top">
+<img src="assets/project-pixortify.svg" width="100%" alt="Pixortify">
+### Pixortify
+Eksperimen **Pixel Rearrangement Image Reconstruction**: menyusun ulang pixel dari gambar sumber agar menyerupai gambar target tanpa membuat atau menduplikasi pixel. Memiliki mode matching, preview, dan metrik kualitas gambar.
+Python · NumPy · SciPy
+[Repository](https://github.com/Mikhayl-05/Pixortify)
 </td>
-<td width="50%">
-<img src="assets/project-encrypter.svg" width="100%" alt="Ilustrasi abstrak proyek Encrypter">
-
-**Encrypter**
-Alat enkripsi teks berbasis browser. Mendukung enkripsi modern **AES-256-GCM** / **AES-128-GCM** dengan PBKDF2-SHA-256 (600.000 iterasi), serta sandi klasik untuk pembelajaran (Caesar, ROT13, Atbash, Vigenère, Rail Fence).
-
-`React` `TypeScript` `Web Crypto API`
-
-[🔗 Lihat Repository](https://github.com/Mikhayl-05/Encrypter) · [🌐 Live Demo](https://mikhayl-encrypter.vercel.app)
-
+<td width="50%" valign="top">
+<img src="assets/project-encrypter.svg" width="100%" alt="Mikhayl Encrypter">
+### Mikhayl Encrypter
+Aplikasi browser untuk mengenkripsi dan mendekripsi teks menggunakan AES-256-GCM, AES-128-GCM, dan sandi klasik melalui Web Crypto API.
+React · TypeScript · Vite · Web Crypto API
+[Repository](https://github.com/Mikhayl-05/Encrypter) · [Live Demo](https://mikhayl-encrypter.vercel.app)
 </td>
 </tr>
 </table>
@@ -159,141 +86,66 @@ Alat enkripsi teks berbasis browser. Mendukung enkripsi modern **AES-256-GCM** /
 <img src="assets/section-divider.svg" width="100%" alt="">
 
 ## 04 · Tech Arsenal
+| Area | Teknologi & tools |
+|---|---|
+| Programming & Web | Python · JavaScript · TypeScript · React · HTML · CSS · Vite |
+| AI, Image & Video | Real-ESRGAN · Practical-RIFE · CUDA · NumPy · SciPy |
+| Integration & Workflow | Node.js · Express · Supabase · Git · GitHub · FFmpeg |
+| Creative Tools & Interests | Figma · OBS Studio · Linux |
 
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**Programming**
-
-![Python](https://img.shields.io/badge/Python-191F4C?style=flat-square&logo=python&logoColor=42D1E5)
-![JavaScript](https://img.shields.io/badge/JavaScript-191F4C?style=flat-square&logo=javascript&logoColor=42D1E5)
-![TypeScript](https://img.shields.io/badge/TypeScript-191F4C?style=flat-square&logo=typescript&logoColor=42D1E5)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-367DA7?style=flat-square&logo=react&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-367DA7?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-367DA7?style=flat-square&logo=css3&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-367DA7?style=flat-square&logo=vite&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**AI / Image / Video**
-
-![Real-ESRGAN](https://img.shields.io/badge/Real--ESRGAN-2A4C6A?style=flat-square&logoColor=B7A762)
-![OpenCV](https://img.shields.io/badge/OpenCV-2A4C6A?style=flat-square&logo=opencv&logoColor=B7A762)
-
-**Backend / Integration**
-
-![Supabase](https://img.shields.io/badge/Supabase-5B95B5?style=flat-square&logo=supabase&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**Creative Tools**
-
-![Figma](https://img.shields.io/badge/Figma-B0214F?style=flat-square&logo=figma&logoColor=white)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-B0214F?style=flat-square&logo=obsstudio&logoColor=white)
-
-**Workflow**
-
-![Git](https://img.shields.io/badge/Git-B7A762?style=flat-square&logo=git&logoColor=191F4C)
-![GitHub](https://img.shields.io/badge/GitHub-B7A762?style=flat-square&logo=github&logoColor=191F4C)
-
-</td>
-</tr>
-</table>
-
-<sub>Catatan: kategori "AI / Image / Video" dan "Backend / Integration" dicantumkan berdasarkan teknologi yang teridentifikasi pada repository Gantengs, FrameFlow, Pixortify, dan Portofolio. Beberapa detail dependensi spesifik masih menunggu konfirmasi pemilik (lihat bagian Featured Projects).</sub>
-
-Beberapa teknologi di atas dipakai secara konsisten lintas proyek. **React + Vite**, misalnya, menjadi fondasi baik di Portofolio maupun Encrypter — dua proyek dengan tujuan sangat berbeda namun sama-sama mengutamakan pengalaman pengguna yang responsif. Sementara itu, **Python** menjadi "rumah" untuk hampir seluruh eksperimen AI dan pemrosesan media, sejalan dengan ekosistemnya yang kaya akan pustaka *computer vision* dan *deep learning*.
+Teknologi ini dipilih dari stack proyek dan informasi di repository serta portfolio. Ini menunjukkan area yang pernah kugunakan atau eksplorasi, bukan klaim sertifikasi atau tingkat keahlian tertentu.
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
-## 05 · Sisi Kreatif
+## 05 · Di Balik Layar: Sisi Kreatif
+- **Fotografi & videografi:** memperhatikan framing, komposisi, pencahayaan, dan storytelling.
+- **Media production:** pernah terlibat dalam tim media kreatif pada bidang sinematografi dan dokumentasi kegiatan.
+- **Live streaming:** menggunakan OBS Studio dan pernah berbagi cara penggunaannya dengan teman-teman.
+- **Graphic design & editing:** mengeksplorasi desain visual, pengolahan foto, dan video editing.
 
-<table>
-<tr>
-<td valign="top">
-
-Identitas Mikhayl tidak berhenti di baris kode. Ada sisi lain yang sama pentingnya: **graphic design, fotografi, videografi, dan visual storytelling.**
-
-- 📷 Dokumentasi foto dan video dalam berbagai momen kreatif.
-- 🎥 Produksi media dan video editing untuk kebutuhan konten.
-- 🔴 Live streaming menggunakan **OBS Studio**, termasuk berbagi pengetahuan OBS dengan teman-teman.
-- 🖌️ Eksplorasi desain visual menggunakan **Affinity Designer** dan **Figma**.
-
-Kombinasi antara kemampuan teknis dan kepekaan visual inilah yang membuat setiap proyek terasa lebih dari sekadar "berjalan dengan baik" — tapi juga enak dipandang dan menyenangkan digunakan.
-
-</td>
-</tr>
-</table>
+Buatku, kode membuat sesuatu bekerja, sedangkan desain dan storytelling membantu membuatnya lebih mudah dipahami dan menyenangkan digunakan.
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
-## 06 · Sedang Dieksplorasi
-
-```
-🌱 Interactive Web Experiences    → membangun pengalaman web yang lebih hidup dan interaktif
-🤖 AI-Powered Image/Video Tools   → melanjutkan eksperimen di Gantengs & FrameFlow
-🎮 Game Development              → mengembangkan game-project-dagang
-🎨 Visual Storytelling           → menyatukan desain, fotografi, dan kode
-```
-
-<sub>Daftar ini mencerminkan arah eksplorasi berdasarkan repository aktif, bukan klaim aktivitas real-time.</sub>
+## 06 · Fokus Eksplorasi
+| Area | Arah eksplorasi |
+|---|---|
+| 🎮 Game Development | Mengembangkan Ancient Merchant dan pengalaman bermain yang lebih kaya. |
+| 🧠 AI & Media Processing | Eksperimen peningkatan gambar, interpolasi video, dan pengolahan citra. |
+| 🌐 Interactive Web | Membangun antarmuka yang responsif, ekspresif, dan menyenangkan digunakan. |
+| 🎨 Creative Technology | Menghubungkan coding dengan desain, animasi, fotografi, dan visual storytelling. |
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
 ## 07 · GitHub Analytics
-
 <div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Mikhayl-05&show_icons=true&hide_title=true&hide_border=true&bg_color=191F4C&title_color=42D1E5&icon_color=B7A762&text_color=DED2D6&ring_color=367DA7" alt="Statistik GitHub Mikhayl-05 — jika gambar gagal dimuat, kunjungi github.com/Mikhayl-05 secara langsung" width="49%">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mikhayl-05&layout=compact&hide_border=true&bg_color=191F4C&title_color=42D1E5&text_color=DED2D6" alt="Bahasa pemrograman teratas Mikhayl-05 — jika gambar gagal dimuat, kunjungi github.com/Mikhayl-05 secara langsung" width="34%">
-
+<img src="https://github-stats-extended.vercel.app/api?username=Mikhayl-05&show_icons=true&hide_title=true&hide_border=true&bg_color=191F4C&title_color=42D1E5&icon_color=B7A762&text_color=DED2D6&ring_color=367DA7" width="49%" alt="Statistik GitHub">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mikhayl-05&layout=compact&hide_border=true&bg_color=191F4C&title_color=42D1E5&text_color=DED2D6" width="34%" alt="Bahasa pemrograman teratas">
 <br>
-
-<img src="https://streak-stats.demolab.com/?user=Mikhayl-05&hide_border=true&background=191F4C&ring=42D1E5&fire=B0214F&currStreakLabel=42D1E5&sideLabels=DED2D6&dates=5B95B5&currStreakNum=DED2D6&sideNums=DED2D6" alt="Streak kontribusi GitHub Mikhayl-05 — jika gambar gagal dimuat, kunjungi github.com/Mikhayl-05 secara langsung" width="70%">
-
+<img src="https://streak-stats.demolab.com/?user=Mikhayl-05&hide_border=true&background=191F4C&ring=42D1E5&fire=B0214F&currStreakLabel=42D1E5&sideLabels=DED2D6&dates=5B95B5&currStreakNum=DED2D6&sideNums=DED2D6" width="70%" alt="GitHub contribution streak">
 </div>
-
-<sub>Seluruh statistik di atas dihasilkan secara dinamis oleh layanan pihak ketiga berdasarkan data publik GitHub dan dapat berubah sewaktu-waktu. Dua kartu teratas menggunakan <strong>GitHub Stats Extended</strong> (<code>github-stats-extended.vercel.app</code>) — fork yang aktif dipelihara dan kompatibel penuh dengan github-readme-stats, karena proyek asli <code>anuraghazra/github-readme-stats</code> per saat README ini disusun sudah tidak dimaintain lagi meski instansnya masih berjalan. Kartu streak menggunakan <strong>streak-stats</strong> (<code>streak-stats.demolab.com</code>). Jika salah satu widget gagal dimuat karena layanan sedang tidak aktif, silakan kunjungi profil GitHub secara langsung untuk data terkini.</sub>
+<sub>Widget statistik menggunakan layanan pihak ketiga dan menampilkan data publik GitHub. Ketersediaan mengikuti layanan masing-masing.</sub>
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
 ## 08 · Contribution Activity
-
 <div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake.svg" alt="Animasi ular yang memakan kotak kontribusi GitHub Mikhayl-05 berdasarkan data kontribusi asli" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake.svg">
+<img src="https://raw.githubusercontent.com/Mikhayl-05/Mikhayl-05/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake">
 </picture>
-
 </div>
-
-<sub>⚠️ **Perlu konfirmasi pemilik:** path output di atas (<code>output</code> branch, nama file <code>github-contribution-grid-snake(-dark).svg</code>) mengikuti konvensi standar workflow <code>Platane/snk</code> yang paling umum dipakai. Workflow asli pada folder <code>.github/workflows</code> di repository ini TIDAK diubah oleh audit ini — silakan sesuaikan path pada tag <code>&lt;picture&gt;</code> di atas apabila nama branch/file keluaran workflow Anda berbeda.</sub>
 
 <img src="assets/section-divider.svg" width="100%" alt="">
 
-## 09 · Connect With Me
-
+## 09 · Temukan Aku
 <div align="center">
-
 [![GitHub](https://img.shields.io/badge/GitHub-191F4C?style=for-the-badge&logo=github&logoColor=42D1E5)](https://github.com/Mikhayl-05)
 [![Portfolio](https://img.shields.io/badge/Portfolio-367DA7?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-eta-eight-75.vercel.app)
-
+[![Instagram](https://img.shields.io/badge/Instagram-B0214F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhmyl_)
+[![Email](https://img.shields.io/badge/Email-2A4C6A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadyusuflauma109@gmail.com)
 </div>
-
-> Kanal kontak lain (email, Instagram, dsb.) belum dicantumkan karena belum ditemukan sumber resmi yang aktif dan dapat diverifikasi dari repository/konfigurasi terbaru. Silakan tambahkan sendiri bila sudah ada alamat yang ingin dipublikasikan.
 
 <img src="assets/section-divider.svg" width="100%" alt="">
-
-<div align="center">
-
-<img src="assets/footer-banner.svg" alt="Terima kasih telah mampir — ayo berkolaborasi. Signature Mikhayl." width="100%">
-
-</div>
+<div align="center"><img src="assets/footer-banner.svg" width="100%" alt="Terima kasih telah berkunjung"></div>
