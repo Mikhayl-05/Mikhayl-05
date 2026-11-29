@@ -41,34 +41,34 @@
       </circle>
 
       <!-- Dark Forest Ruins & Trees Silhouette -->
-      <path d="M12 204V86l14-20v138zM240 204V68l12-16v152z" fill="#191F4C" opacity="0.9"/>
-      <rect x="0" y="198" width="262" height="34" rx="8" fill="#191F4C"/>
+      <path d="M12 186V86l14-20v120zM240 186V68l12-16v134z" fill="#191F4C" opacity="0.9"/>
+      <rect x="0" y="180" width="262" height="52" rx="8" fill="#191F4C"/>
 
       <!-- Water Puddle Reflection Ripples -->
-      <ellipse cx="130" cy="212" rx="86" ry="7" fill="none" stroke="#42D1E5" stroke-width="1.5" opacity="0.65">
-        <animate attributeName="rx" values="72;98;72" dur="3s" repeatCount="indefinite"/>
+      <ellipse cx="130" cy="193" rx="82" ry="6" fill="none" stroke="#42D1E5" stroke-width="1.5" opacity="0.65">
+        <animate attributeName="rx" values="68;94;68" dur="3s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.7;0.25;0.7" dur="3s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="176" cy="215" rx="44" ry="4.5" fill="none" stroke="#B0214F" stroke-width="1.4" opacity="0.75">
-        <animate attributeName="rx" values="34;52;34" dur="2.6s" repeatCount="indefinite"/>
+      <ellipse cx="176" cy="195" rx="40" ry="4" fill="none" stroke="#B0214F" stroke-width="1.4" opacity="0.75">
+        <animate attributeName="rx" values="30;48;30" dur="2.6s" repeatCount="indefinite"/>
       </ellipse>
 
       <!-- Pedang Pusaka Cyan (Left of Duel) -->
-      <g transform="translate(72, 132) rotate(-14)">
-        <animateTransform attributeName="transform" type="translate" values="72 132; 72 126; 72 132" dur="3.4s" repeatCount="indefinite"/>
-        <polygon points="0,-62 6,-44 4,24 -4,24 -6,-44" fill="#42D1E5" stroke="#DED2D6" stroke-width="1"/>
-        <rect x="-15" y="24" width="30" height="5" rx="2.5" fill="#B7A762"/>
-        <rect x="-3" y="29" width="6" height="18" rx="2" fill="#2A4C6A"/>
-        <circle cx="0" cy="-22" r="14" fill="none" stroke="#42D1E5" stroke-width="1.2" opacity="0.7">
+      <g transform="translate(72, 122) rotate(-14)">
+        <animateTransform attributeName="transform" type="translate" values="72 122; 72 116; 72 122" dur="3.4s" repeatCount="indefinite"/>
+        <polygon points="0,-58 6,-40 4,22 -4,22 -6,-40" fill="#42D1E5" stroke="#DED2D6" stroke-width="1"/>
+        <rect x="-15" y="22" width="30" height="5" rx="2.5" fill="#B7A762"/>
+        <rect x="-3" y="27" width="6" height="16" rx="2" fill="#2A4C6A"/>
+        <circle cx="0" cy="-20" r="14" fill="none" stroke="#42D1E5" stroke-width="1.2" opacity="0.7">
           <animate attributeName="r" values="10;18;10" dur="2.2s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.2s" repeatCount="indefinite"/>
         </circle>
       </g>
 
       <!-- Naga Neraka Silhouette & Glowing Eye (Right of Duel) -->
-      <g transform="translate(178, 108)">
+      <g transform="translate(178, 100)">
         <!-- Sakuga Impact Ring -->
-        <circle cx="0" cy="0" r="48" fill="none" stroke="#B0214F" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.6">
+        <circle cx="0" cy="0" r="46" fill="none" stroke="#B0214F" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.6">
           <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
         </circle>
         <!-- Dragon Horns & Head -->
@@ -85,21 +85,22 @@
       </g>
 
       <!-- Rising Glowing Embers -->
-      <circle cx="148" cy="180" r="2.5" fill="#B7A762">
-        <animate attributeName="cy" values="192;52" dur="3.4s" repeatCount="indefinite"/>
+      <circle cx="148" cy="170" r="2.5" fill="#B7A762">
+        <animate attributeName="cy" values="176;46" dur="3.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;0" dur="3.4s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="198" cy="170" r="3" fill="#B0214F">
-        <animate attributeName="cy" values="196;38" dur="4.1s" repeatCount="indefinite"/>
+      <circle cx="198" cy="160" r="3" fill="#B0214F">
+        <animate attributeName="cy" values="178;36" dur="4.1s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;0" dur="4.1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="116" cy="185" r="2" fill="#42D1E5">
-        <animate attributeName="cy" values="196;66" dur="2.9s" repeatCount="indefinite"/>
+      <circle cx="116" cy="172" r="2" fill="#42D1E5">
+        <animate attributeName="cy" values="176;60" dur="2.9s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.9;0" dur="2.9s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Top-right mini tag -->
-      <text x="131" y="220" fill="#DED2D6" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="1.2">PENDEKAR.MIKHAYL.MY.ID // 60 FPS</text>
+      <!-- Clean bottom label -->
+      <line x1="20" y1="206" x2="242" y2="206" stroke="#367DA7" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="131" y="222" fill="#DED2D6" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="1.1">PENDEKAR.MIKHAYL.MY.ID // 60 FPS</text>
     </g>
 
     <!-- Text Content on Left -->

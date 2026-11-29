@@ -79,32 +79,11 @@
 
 > *"Mungkin banyak yang ngira gue wibu.. tapi seriusan, gue cuma sekedar **interest aja sama gayanya** dan bahkan jarang nonton anime. Intinya hidup di gua kayak **kanvas** — tinggal coret aja, **asal jangan keluar dari batasan kanvas**."*
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-1.jpg" width="100%" alt="Visual Moodboard 01 — Crimson &amp; Glitch">
-      <br>
-      <sub><b><code>01 // EKSPRESI</code></b> — Kontras tajam &amp; energi visual.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-2.jpg" width="100%" alt="Visual Moodboard 02 — Bold Lineart">
-      <br>
-      <sub><b><code>02 // GAYA LINEART</code></b> — Garis tegas, simpel, santai.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-3.jpg" width="100%" alt="Visual Moodboard 03 — Midnight Glow">
-      <br>
-      <sub><b><code>03 // MODE MALAM</code></b> — Teman ngulik di balik layar.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/anime-4.jpg" width="100%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus">
-      <br>
-      <sub><b><code>04 // FOKUS KANVAS</code></b> — Melihat detail dalam batasnya.</sub>
-    </td>
-  </tr>
-</table>
+| <img src="assets/anime-1.jpg" width="100%" alt="Visual Moodboard 01 — Crimson &amp; Glitch"> | <img src="assets/anime-2.jpg" width="100%" alt="Visual Moodboard 02 — Bold Lineart"> |
+|:---:|:---:|
+| <sub><b><code>01 // EKSPRESI</code></b> — Kontras tajam &amp; energi visual.</sub> | <sub><b><code>02 // GAYA LINEART</code></b> — Garis tegas, simpel, santai.</sub> |
+| <img src="assets/anime-3.jpg" width="100%" alt="Visual Moodboard 03 — Midnight Glow"> | <img src="assets/anime-4.jpg" width="100%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus"> |
+| <sub><b><code>03 // MODE MALAM</code></b> — Teman ngulik di balik layar.</sub> | <sub><b><code>04 // FOKUS KANVAS</code></b> — Melihat detail dalam batasnya.</sub> |
 
 <p align="center">
   <img src="assets/section-divider.svg" width="100%" alt="">
@@ -112,28 +91,11 @@
 
 ## `03` ✧ Hal yang Suka Kubangun
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎮 Membuat Game Apapun</h3>
-      <p>Suka banget merancang dan membangun <b>game apapun</b> — mulai dari gim strategi ekonomi Nusantara sampai aksi <em>boss-duel</em> 2D <em>pixel art</em> dengan AI bos, sistem <em>parry</em>, shader WebGL2, dan audio prosedural.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Web &amp; Pengalaman Interaktif</h3>
-      <p>Merancang antarmuka modern dengan <b>React, TypeScript, JavaScript, HTML/CSS, dan Vite</b>. Fokus pada detail UI, animasi halus, serta pengalaman pengguna yang hidup — seperti di <a href="https://mikhayl.my.id"><b>mikhayl.my.id</b></a>.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 AI &amp; Digital Imaging</h3>
-      <p>Eksperimen pemrosesan citra dan video berbasis AI: <b>image upscaling, video frame interpolation, computer vision, dan rekonstruksi pixel</b>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🐧 Linux, Python &amp; Produksi Media</h3>
-      <p>Membangun skrip otomasi, tools desktop di <b>Linux</b>, serta <b>desain grafis, fotografi, videografi, video editing, dan OBS Studio</b>. Kode bikin sesuatu bekerja; visual bikin sesuatu berkarakter.</p>
-    </td>
-  </tr>
-</table>
+| **🎮 Membuat Game Apapun** | **🌐 Web & Pengalaman Interaktif** |
+|:---|:---|
+| Merancang dan membangun **game apapun** — mulai dari gim strategi ekonomi Nusantara (*Ancient Merchant*) sampai aksi *boss-duel* 2D *pixel art* dengan AI bos, sistem *parry*, shader WebGL2, dan audio prosedural (*Hutan Naga*). | Merancang antarmuka modern dengan **React, TypeScript, JavaScript, HTML/CSS, dan Vite**. Fokus pada detail UI, animasi halus, serta pengalaman pengguna yang hidup — seperti di [**mikhayl.my.id**](https://mikhayl.my.id). |
+| **🧠 AI & Digital Imaging** | **🐧 Linux, Python & Produksi Media** |
+| Eksperimen pemrosesan citra dan video berbasis AI: **image upscaling, video frame interpolation, computer vision, dan rekonstruksi pixel**. | Membangun skrip otomasi, tools desktop di **Linux**, serta **desain grafis, fotografi, videografi, video editing, dan OBS Studio**. Kode bikin sesuatu bekerja; visual bikin sesuatu berkarakter. |
 
 <p align="center">
   <img src="assets/section-divider.svg" width="100%" alt="">
@@ -143,114 +105,25 @@
 
 <p align="center"><sub>Setiap kartu di bawah menggunakan ilustrasi vektor SVG animasi kustom bertema proyek masing-masing.</sub></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/game-pendekar">
-        <img src="assets/project-hutan-naga.svg" width="100%" alt="Hutan Naga — Pendekar vs Naga Neraka">
-      </a>
-      <br>
-      <b><a href="https://pendekar.mikhayl.my.id/">Hutan Naga: Pendekar vs Naga Neraka</a></b>
-      <br>
-      Game aksi <em>boss-duel</em> pixel art 2D bertema <em>Dark Fantasy</em> dengan intro sinematik <em>real-time</em>, pencahayaan <b>2D Ray-Tracing</b>, refleksi air &amp; bloom <b>WebGL2</b>, <b>5 gaya Sakuga Impact Frame</b>, 2 pejuang, 3 pusaka, dan Bos Naga Neraka 3 fase (PWA offline-first 60 FPS).
-      <br>
-      <sub><code>React 19</code> · <code>TypeScript</code> · <code>WebGL2</code> · <code>2D Ray-Tracing</code> · <code>Web Audio API</code></sub>
-      <br>
-      <a href="https://pendekar.mikhayl.my.id/"><b>🎮 Mainkan Sekarang</b></a> · <a href="https://github.com/Mikhayl-05/game-pendekar">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/game-project-dagang">
-        <img src="assets/project-ancient-merchant.svg" width="100%" alt="Ancient Merchant: Jejak Barter Nusantara">
-      </a>
-      <br>
-      <b><a href="https://barter.mikhayl.my.id">Ancient Merchant: Jejak Barter Nusantara</a></b>
-      <br>
-      Gim strategi barter berlatar pesisir Gorontalo dan Nusantara. Kelangkaan barang, biaya peluang, cuaca, dan kapal niaga membentuk tantangan dalam <b>20 level dan 6 bab</b>.
-      <br>
-      <sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>Express</code></sub>
-      <br>
-      <a href="https://barter.mikhayl.my.id"><b>🎮 Mainkan</b></a> · <a href="https://github.com/Mikhayl-05/game-project-dagang">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/Portofolio">
-        <img src="assets/project-portfolio.svg" width="100%" alt="mikhayl.my.id — Personal Portfolio">
-      </a>
-      <br>
-      <b><a href="https://mikhayl.my.id">Personal Portfolio (mikhayl.my.id)</a></b>
-      <br>
-      Web portofolio interaktif React 19 + Vite dengan theme system, music player, 3D flip cards, terminal Linux simulasi, mode Matrix, mini-game Snake, achievements, dan guestbook Supabase.
-      <br>
-      <sub><code>React 19</code> · <code>Vite</code> · <code>GitHub REST API</code> · <code>Supabase</code></sub>
-      <br>
-      <a href="https://mikhayl.my.id"><b>🌐 Kunjungi Website</b></a> · <a href="https://github.com/Mikhayl-05/Portofolio">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/Encrypter">
-        <img src="assets/project-encrypter.svg" width="100%" alt="Mikhayl Encrypter — AES-256-GCM">
-      </a>
-      <br>
-      <b><a href="https://mikhayl-encrypter.vercel.app">Mikhayl Encrypter</a></b>
-      <br>
-      Aplikasi enkripsi teks langsung di browser dengan AES-256-GCM / AES-128-GCM serta sandi klasik. Memanfaatkan Web Crypto API dan PBKDF2-SHA-256 tanpa mengirim data ke server.
-      <br>
-      <sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Web Crypto API</code></sub>
-      <br>
-      <a href="https://mikhayl-encrypter.vercel.app"><b>🔐 Buka Aplikasi</b></a> · <a href="https://github.com/Mikhayl-05/Encrypter">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/Gantengs">
-        <img src="assets/project-gantengs.svg" width="100%" alt="Gantengs — AI Image Upscaler">
-      </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/Gantengs">Gantengs</a></b>
-      <br>
-      AI image upscaler berbasis Real-ESRGAN untuk meningkatkan resolusi foto rendah menjadi tajam dengan model <code>x4plus</code> untuk foto dan <code>x4plus-anime</code> untuk ilustrasi 2D.
-      <br>
-      <sub><code>Python</code> · <code>Real-ESRGAN</code> · <code>NCNN Vulkan</code></sub>
-      <br>
-      <a href="https://github.com/Mikhayl-05/Gantengs">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mikhayl-05/FrameFlow">
-        <img src="assets/project-frameflow.svg" width="100%" alt="FrameFlow — AI Video Frame Interpolation">
-      </a>
-      <br>
-      <b><a href="https://github.com/Mikhayl-05/FrameFlow">FrameFlow</a></b>
-      <br>
-      GUI AI video frame interpolation berbasis Practical-RIFE untuk membuat gerakan video lebih mulus, lengkap dengan multiplier FPS, preview, progress tracker, dan penggabungan audio via FFmpeg.
-      <br>
-      <sub><code>Python</code> · <code>CUDA</code> · <code>CustomTkinter</code> · <code>FFmpeg</code></sub>
-      <br>
-      <a href="https://github.com/Mikhayl-05/FrameFlow">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <table>
-        <tr>
-          <td width="48%" valign="middle">
-            <a href="https://github.com/Mikhayl-05/Pixortify">
-              <img src="assets/project-pixortify.svg" width="100%" alt="Pixortify — Pixel Rearrangement">
-            </a>
-          </td>
-          <td width="52%" valign="middle">
-            <b><a href="https://github.com/Mikhayl-05/Pixortify">Pixortify — Pixel Rearrangement Image Reconstruction</a></b>
-            <br><br>
-            Eksperimen rekonstruksi gambar dengan menyusun ulang posisi pixel sebagai permutasi untuk mendekati gambar target. Dilengkapi berbagai mode pencocokan serta evaluasi metrik kualitas citra <b>MSE, PSNR, dan SSIM</b>.
-            <br><br>
-            <sub><code>Python</code> · <code>NumPy</code> · <code>SciPy</code> · <code>PRIR</code></sub>
-            <br><br>
-            <a href="https://github.com/Mikhayl-05/Pixortify"><b>📦 Lihat Repository</b></a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+|  |  |
+|:---:|:---:|
+| <a href="https://github.com/Mikhayl-05/game-pendekar"><img src="assets/project-hutan-naga.svg" width="100%" alt="Hutan Naga — Pendekar vs Naga Neraka"></a> | <a href="https://github.com/Mikhayl-05/game-project-dagang"><img src="assets/project-ancient-merchant.svg" width="100%" alt="Ancient Merchant: Jejak Barter Nusantara"></a> |
+| **[Hutan Naga: Pendekar vs Naga Neraka](https://pendekar.mikhayl.my.id/)**<br>Game aksi *boss-duel* pixel art 2D bertema *Dark Fantasy* dengan intro sinematik *real-time*, pencahayaan **2D Ray-Tracing**, refleksi air & bloom **WebGL2**, **5 gaya Sakuga Impact Frame**, 2 pejuang, 3 pusaka, dan Bos Naga Neraka 3 fase (PWA offline-first 60 FPS).<br><sub>`React 19` · `TypeScript` · `WebGL2` · `2D Ray-Tracing` · `Web Audio API`</sub><br>[🎮 Mainkan Sekarang](https://pendekar.mikhayl.my.id/) · [Repository](https://github.com/Mikhayl-05/game-pendekar) | **[Ancient Merchant: Jejak Barter Nusantara](https://barter.mikhayl.my.id)**<br>Gim strategi barter berlatar pesisir Gorontalo dan Nusantara. Kelangkaan barang, biaya peluang, cuaca, dan kapal niaga membentuk tantangan dalam **20 level dan 6 bab**.<br><sub>`HTML` · `CSS` · `JavaScript` · `Node.js` · `Express`</sub><br>[🎮 Mainkan](https://barter.mikhayl.my.id) · [Repository](https://github.com/Mikhayl-05/game-project-dagang) |
+| <a href="https://github.com/Mikhayl-05/Portofolio"><img src="assets/project-portfolio.svg" width="100%" alt="mikhayl.my.id — Personal Portfolio"></a> | <a href="https://github.com/Mikhayl-05/Encrypter"><img src="assets/project-encrypter.svg" width="100%" alt="Mikhayl Encrypter — AES-256-GCM"></a> |
+| **[Personal Portfolio (mikhayl.my.id)](https://mikhayl.my.id)**<br>Web portofolio interaktif React 19 + Vite dengan theme system, music player, 3D flip cards, terminal Linux simulasi, mode Matrix, mini-game Snake, achievements, dan guestbook Supabase.<br><sub>`React 19` · `Vite` · `GitHub REST API` · `Supabase`</sub><br>[🌐 Kunjungi Website](https://mikhayl.my.id) · [Repository](https://github.com/Mikhayl-05/Portofolio) | **[Mikhayl Encrypter](https://mikhayl-encrypter.vercel.app)**<br>Aplikasi enkripsi teks langsung di browser dengan AES-256-GCM / AES-128-GCM serta sandi klasik. Memanfaatkan Web Crypto API dan PBKDF2-SHA-256 tanpa mengirim data ke server.<br><sub>`React` · `TypeScript` · `Vite` · `Web Crypto API`</sub><br>[🔐 Buka Aplikasi](https://mikhayl-encrypter.vercel.app) · [Repository](https://github.com/Mikhayl-05/Encrypter) |
+| <a href="https://github.com/Mikhayl-05/Gantengs"><img src="assets/project-gantengs.svg" width="100%" alt="Gantengs — AI Image Upscaler"></a> | <a href="https://github.com/Mikhayl-05/FrameFlow"><img src="assets/project-frameflow.svg" width="100%" alt="FrameFlow — AI Video Frame Interpolation"></a> |
+| **[Gantengs](https://github.com/Mikhayl-05/Gantengs)**<br>AI image upscaler berbasis Real-ESRGAN untuk meningkatkan resolusi foto rendah menjadi tajam dengan model `x4plus` untuk foto dan `x4plus-anime` untuk ilustrasi 2D.<br><sub>`Python` · `Real-ESRGAN` · `NCNN Vulkan`</sub><br>[Repository](https://github.com/Mikhayl-05/Gantengs) | **[FrameFlow](https://github.com/Mikhayl-05/FrameFlow)**<br>GUI AI video frame interpolation berbasis Practical-RIFE untuk membuat gerakan video lebih mulus, lengkap dengan multiplier FPS, preview, progress tracker, dan penggabungan audio via FFmpeg.<br><sub>`Python` · `CUDA` · `CustomTkinter` · `FFmpeg`</sub><br>[Repository](https://github.com/Mikhayl-05/FrameFlow) |
+
+<p align="center">
+  <a href="https://github.com/Mikhayl-05/Pixortify"><img src="assets/project-pixortify.svg" width="520" alt="Pixortify — Pixel Rearrangement"></a>
+</p>
+<p align="center">
+  <b><a href="https://github.com/Mikhayl-05/Pixortify">Pixortify — Pixel Rearrangement Image Reconstruction</a></b><br>
+  Eksperimen rekonstruksi gambar dengan menyusun ulang posisi pixel sebagai permutasi untuk mendekati gambar target.<br>
+  Dilengkapi berbagai mode pencocokan serta evaluasi metrik kualitas citra <b>MSE, PSNR, dan SSIM</b>.<br>
+  <sub><code>Python</code> · <code>NumPy</code> · <code>SciPy</code> · <code>PRIR</code></sub><br>
+  <a href="https://github.com/Mikhayl-05/Pixortify"><b>📦 Lihat Repository</b></a>
+</p>
 
 <details>
   <summary><b>🧪 Eksperimen &amp; Lab Lainnya (Automation · CLI · Vibe Coding)</b></summary>
@@ -310,40 +183,22 @@
 
 ## `06` ◇ Sisi Kreatif &amp; Fokus Eksplorasi
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎬 Di Balik Layar &amp; Visual</h3>
-      <ul>
-        <li><b>Fotografi &amp; Videografi</b> — mengulik framing, komposisi, pencahayaan, dan <em>visual storytelling</em>.</li>
-        <li><b>Produksi Media</b> — aktif di tim media kreatif, khususnya sinematografi dan dokumentasi kegiatan.</li>
-        <li><b>Video Editing &amp; Desain Grafis</b> — merangkai ritme visual, warna, dan tata letak agar punya karakter.</li>
-        <li><b>Live Streaming</b> — menyiapkan siaran lewat <b>OBS Studio</b> dan berbagi pengaturannya ke teman-teman.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧭 Arah Eksplorasi Saat Ini</h3>
-      <table>
-        <tr>
-          <td>🎮 <b>Game Dev</b></td>
-          <td>Ekspansi <em>Hutan Naga</em> (Metroidvania Arc 1) &amp; level baru <em>Ancient Merchant</em>.</td>
-        </tr>
-        <tr>
-          <td>🧠 <b>AI Media</b></td>
-          <td>Peningkatan citra, interpolasi video, dan computer vision.</td>
-        </tr>
-        <tr>
-          <td>🌐 <b>Web Interaktif</b></td>
-          <td>Membangun UI yang responsif dan ekspresif di <a href="https://mikhayl.my.id">mikhayl.my.id</a>.</td>
-        </tr>
-        <tr>
-          <td>🐧 <b>Linux &amp; Keamanan</b></td>
-          <td>Eksperimen terminal, otomasi sistem, dan dasar-dasar keamanan.</td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+### 🎬 Di Balik Layar &amp; Visual
+
+| **📷 Fotografi & Videografi** | **🎥 Produksi Media** |
+|:---|:---|
+| Mengulik *framing*, komposisi, pencahayaan, dan *visual storytelling* lewat kamera. | Aktif di tim media kreatif, khususnya sinematografi dan dokumentasi kegiatan. |
+| **✂️ Video Editing & Desain Grafis** | **📡 Live Streaming** |
+| Merangkai ritme visual, warna, dan tata letak agar setiap karya punya karakter. | Menyiapkan siaran lewat **OBS Studio** dan berbagi pengaturannya ke teman-teman. |
+
+### 🧭 Arah Eksplorasi Saat Ini
+
+| Fokus | Yang Sedang Dikembangkan |
+|:---|:---|
+| 🎮 **Game Dev** | Ekspansi *Hutan Naga* (Metroidvania Arc 1) &amp; level baru *Ancient Merchant*. |
+| 🧠 **AI Media** | Peningkatan citra, interpolasi video, dan *computer vision*. |
+| 🌐 **Web Interaktif** | Membangun UI yang responsif dan ekspresif di [mikhayl.my.id](https://mikhayl.my.id). |
+| 🐧 **Linux &amp; Keamanan** | Eksperimen terminal, otomasi sistem, dan dasar-dasar keamanan. |
 
 <p align="center">
   <img src="assets/section-divider.svg" width="100%" alt="">
@@ -352,12 +207,12 @@
 ## `07` ◉ Telemetri &amp; Aktivitas GitHub
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Mikhayl-05&show_icons=true&hide_title=true&hide_border=true&bg_color=191F4C&title_color=42D1E5&icon_color=B7A762&text_color=DED2D6&ring_color=367DA7" alt="Statistik GitHub Mikhayl" width="51%">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mikhayl-05&layout=compact&hide_border=true&bg_color=191F4C&title_color=42D1E5&text_color=DED2D6" alt="Bahasa Teratas Mikhayl" width="38%">
+  <img src="https://github-stats-extended.vercel.app/api?username=Mikhayl-05&show_icons=true&hide_title=true&hide_border=true&bg_color=191F4C&title_color=42D1E5&icon_color=B7A762&text_color=DED2D6&ring_color=367DA7" alt="Statistik GitHub Mikhayl" width="55%">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mikhayl-05&layout=compact&hide_border=true&bg_color=191F4C&title_color=42D1E5&text_color=DED2D6" alt="Bahasa Teratas Mikhayl" width="39%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mikhayl-05&hide_border=true&background=191F4C&ring=42D1E5&fire=B0214F&currStreakLabel=42D1E5&sideLabels=DED2D6&dates=5B95B5&currStreakNum=FFFFFF&sideNums=DED2D6" alt="GitHub Streak Mikhayl" width="70%">
+  <img src="https://streak-stats.demolab.com/?user=Mikhayl-05&hide_border=true&background=191F4C&ring=42D1E5&fire=B0214F&currStreakLabel=42D1E5&sideLabels=DED2D6&dates=5B95B5&currStreakNum=FFFFFF&sideNums=DED2D6" alt="GitHub Streak Mikhayl" width="74%">
 </p>
 
 <p align="center">
