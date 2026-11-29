@@ -1,1 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-label="Ancient Merchant: barter strategy puzzle"><defs><linearGradient id="bg"><stop stop-color="#191F4C"/><stop offset="1" stop-color="#2A4C6A"/></linearGradient></defs><rect width="640" height="280" rx="20" fill="url(#bg)"/><circle cx="480" cy="105" r="55" fill="#B7A762" opacity=".8"/><path d="M360 158h220l-28 36H390z" fill="#B7A762"/><path d="M470 65v93M470 72l79 75h-79z" fill="#DED2D6"/><path d="M456 74l-65 81h65z" fill="#B0214F"/><path d="M346 208q110-25 255 0M360 225q96-15 226 0" fill="none" stroke="#42D1E5" stroke-width="4"/><text x="38" y="75" fill="#B7A762" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3">MIKHAYL / SELECTED WORK</text><text x="36" y="153" fill="white" font-family="Arial" font-size="28" font-weight="800">ANCIENT MERCHANT</text><text x="38" y="184" fill="#DED2D6" font-family="Arial" font-size="15">Barter strategy puzzle · Nusantara</text><path d="M38 216h235" stroke="#B7A762" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Ancient Merchant: Jejak Barter Nusantara">
+  <defs>
+    <linearGradient id="am-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191F4C"/>
+      <stop offset="100%" stop-color="#2A4C6A"/>
+    </linearGradient>
+    <radialGradient id="am-sun">
+      <stop offset="0%" stop-color="#B7A762" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#B7A762" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="am-clip">
+      <rect width="640" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#am-clip)">
+    <rect width="640" height="300" fill="url(#am-bg)"/>
+
+    <!-- Breathing Nusantara Golden Sun -->
+    <circle cx="485" cy="108" r="84" fill="url(#am-sun)">
+      <animate attributeName="r" values="76;92;76" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="485" cy="108" r="46" fill="#B7A762" opacity="0.9"/>
+
+    <!-- Rocking Merchant Ship -->
+    <g transform="translate(470, 145)">
+      <animateTransform attributeName="transform" type="rotate" values="-3 470 165; 3 470 165; -3 470 165" dur="4.2s" repeatCount="indefinite" additive="sum"/>
+      <!-- Hull -->
+      <path d="M-105 15h210l-28 38h-152z" fill="#B7A762"/>
+      <!-- Mast -->
+      <line x1="0" y1="-82" x2="0" y2="15" stroke="#DED2D6" stroke-width="3.5"/>
+      <!-- Sails -->
+      <path d="M4 -75l76 74h-76z" fill="#DED2D6"/>
+      <path d="M-6 -72l-64 71h64z" fill="#B0214F"/>
+      <!-- Pennant flag -->
+      <path d="M0 -82l24 6-24 6z" fill="#42D1E5">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Animated Ocean Waves -->
+    <path d="M335 208q110-22 265 0" fill="none" stroke="#42D1E5" stroke-width="4" stroke-linecap="round">
+      <animate attributeName="d" values="M335 208q110-22 265 0;M335 202q110 22 265 0;M335 208q110-22 265 0" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M352 226q96-14 232 0" fill="none" stroke="#5B95B5" stroke-width="3" stroke-linecap="round" opacity="0.8">
+      <animate attributeName="d" values="M352 226q96 14 232 0;M352 222q96-16 232 0;M352 226q96 14 232 0" dur="4.4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Text Content -->
+    <rect x="38" y="42" width="166" height="24" rx="12" fill="#191F4C" stroke="#B7A762" stroke-opacity="0.6"/>
+    <circle cx="53" cy="54" r="3.5" fill="#B7A762">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="65" y="58" fill="#B7A762" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">GAME STRATEGI</text>
+
+    <text x="38" y="114" fill="#FFFFFF" font-family="'Inter',sans-serif" font-size="27" font-weight="800">ANCIENT</text>
+    <text x="38" y="146" fill="#FFFFFF" font-family="'Inter',sans-serif" font-size="27" font-weight="800">MERCHANT</text>
+    <text x="38" y="178" fill="#DED2D6" font-family="'Inter',sans-serif" font-size="14">Jejak Barter Nusantara · 20 Level · 6 Bab</text>
+
+    <!-- Animated progress line -->
+    <rect x="38" y="210" width="245" height="4" rx="2" fill="#191F4C"/>
+    <rect x="38" y="210" width="180" height="4" rx="2" fill="#B7A762">
+      <animate attributeName="width" values="120;245;120" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="38" y="246" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="11.5">HTML · CSS · JS · Node.js · Express</text>
+    <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.5" fill="none" stroke="#B7A762" stroke-opacity="0.32" stroke-width="1.5"/>
+  </g>
+</svg>

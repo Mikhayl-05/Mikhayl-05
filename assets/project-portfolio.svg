@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-label="Personal Portfolio: interactive web"><defs><linearGradient id="bg"><stop stop-color="#191F4C"/><stop offset="1" stop-color="#2A4C6A"/></linearGradient></defs><rect width="640" height="280" rx="20" fill="url(#bg)"/><rect x="360" y="52" width="218" height="158" rx="13" fill="#111831" stroke="#42D1E5" stroke-width="2"/><rect x="374" y="67" width="190" height="19" rx="5" fill="#367DA7"/><circle cx="387" cy="76" r="3" fill="#DED2D6"/><circle cx="400" cy="76" r="3" fill="#B7A762"/><rect x="376" y="98" width="76" height="99" rx="7" fill="#2A4C6A"/><path d="M386 174l18-22 15 13 18-29" fill="none" stroke="#42D1E5" stroke-width="4"/><rect x="462" y="99" width="101" height="40" rx="7" fill="#367DA7"/><rect x="462" y="148" width="101" height="48" rx="7" fill="#B0214F" opacity=".8"/><text x="38" y="75" fill="#42D1E5" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3">MIKHAYL / SELECTED WORK</text><text x="36" y="153" fill="white" font-family="Arial" font-size="28" font-weight="800">PERSONAL PORTFOLIO</text><text x="38" y="184" fill="#DED2D6" font-family="Arial" font-size="15">Interactive web · React + Vite</text><path d="M38 216h235" stroke="#42D1E5" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="mikhayl.my.id — Personal Portfolio">
+  <defs>
+    <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191F4C"/>
+      <stop offset="100%" stop-color="#2A4C6A"/>
+    </linearGradient>
+    <clipPath id="pf-clip">
+      <rect width="640" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pf-clip)">
+    <rect width="640" height="300" fill="url(#pf-bg)"/>
+
+    <!-- Browser UI Window -->
+    <g transform="translate(348, 48)">
+      <rect width="248" height="196" rx="14" fill="#131838" stroke="#42D1E5" stroke-width="1.8"/>
+      <!-- Address Bar -->
+      <rect x="14" y="14" width="220" height="24" rx="6" fill="#2A4C6A"/>
+      <circle cx="28" cy="26" r="3.5" fill="#B0214F"/>
+      <circle cx="40" cy="26" r="3.5" fill="#B7A762"/>
+      <circle cx="52" cy="26" r="3.5" fill="#42D1E5"/>
+      <text x="72" y="30" fill="#DED2D6" font-family="'JetBrains Mono',monospace" font-size="10.5">mikhayl.my.id</text>
+
+      <!-- Left Chart Card -->
+      <rect x="14" y="48" width="96" height="132" rx="8" fill="#191F4C" stroke="#367DA7" stroke-opacity="0.5"/>
+      <!-- Animated Sparkline -->
+      <path d="M26 146 L46 122 L64 134 L94 94" fill="none" stroke="#42D1E5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="110" stroke-dashoffset="110">
+        <animate attributeName="stroke-dashoffset" values="110;0;0;110" dur="4.2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="94" cy="94" r="4.5" fill="#B7A762">
+        <animate attributeName="r" values="3.5;6;3.5" dur="2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Right Floating Cards -->
+      <rect x="120" y="48" width="114" height="58" rx="8" fill="#367DA7" fill-opacity="0.8">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="132" y="62" width="58" height="7" rx="3.5" fill="#DED2D6"/>
+      <rect x="132" y="76" width="84" height="6" rx="3" fill="#42D1E5" opacity="0.8"/>
+
+      <rect x="120" y="116" width="114" height="64" rx="8" fill="#B0214F" fill-opacity="0.78">
+        <animate attributeName="y" values="116;112;116" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="132" y="132" width="70" height="7" rx="3.5" fill="#FFFFFF" opacity="0.9"/>
+      <rect x="132" y="146" width="44" height="6" rx="3" fill="#B7A762"/>
+    </g>
+
+    <!-- Text Content -->
+    <rect x="38" y="42" width="156" height="24" rx="12" fill="#191F4C" stroke="#42D1E5" stroke-opacity="0.65"/>
+    <circle cx="53" cy="54" r="3.5" fill="#42D1E5">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="65" y="58" fill="#42D1E5" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">WEB UTAMA</text>
+
+    <text x="38" y="114" fill="#FFFFFF" font-family="'Inter',sans-serif" font-size="27" font-weight="800">MIKHAYL.MY.ID</text>
+    <text x="38" y="144" fill="#42D1E5" font-family="'Inter',sans-serif" font-size="18" font-weight="700">Personal Portfolio</text>
+    <text x="38" y="176" fill="#DED2D6" font-family="'Inter',sans-serif" font-size="13.5">3D Cards · Terminal Linux · Snake · Matrix</text>
+
+    <rect x="38" y="210" width="245" height="4" rx="2" fill="#191F4C"/>
+    <rect x="38" y="210" width="245" height="4" rx="2" fill="#42D1E5">
+      <animate attributeName="width" values="90;245;90" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="38" y="246" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="11.5">React 19 · Vite · GitHub API · Supabase</text>
+    <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.5" fill="none" stroke="#42D1E5" stroke-opacity="0.34" stroke-width="1.5"/>
+  </g>
+</svg>

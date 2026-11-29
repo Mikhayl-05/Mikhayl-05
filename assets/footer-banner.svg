@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="168" viewBox="0 0 1280 168"><defs><linearGradient id="b"><stop stop-color="#191F4C"/><stop offset="1" stop-color="#2A4C6A"/></linearGradient><radialGradient id="g"><stop stop-color="#42D1E5" stop-opacity=".22"/><stop offset="1" stop-color="#42D1E5" stop-opacity="0"/></radialGradient></defs><rect width="1280" height="168" rx="22" fill="url(#b)"/><circle cx="1100" cy="75" r="160" fill="url(#g)"/><g fill="none" stroke="#42D1E5" opacity=".5"><path d="M900 120c90-100 190-100 300 0M930 132c85-72 165-72 250 0"/><circle cx="1055" cy="70" r="38"/></g><text x="58" y="68" fill="#42D1E5" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">THANK YOU FOR STOPPING BY</text><text x="58" y="111" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="31" font-weight="700">Mari bangun sesuatu yang bermakna.</text><text x="60" y="142" fill="#DED2D6" font-family="Arial,sans-serif" font-size="14">Terbuka untuk diskusi, ide kreatif, dan kolaborasi.</text><text x="1185" y="145" fill="#B7A762" font-family="Georgia,serif" font-size="17" font-style="italic" text-anchor="end">— Mikhayl</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" role="img" aria-label="Footer Banner — Mikhayl Kanvas Hidup">
+  <defs>
+    <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191F4C"/>
+      <stop offset="100%" stop-color="#2A4C6A"/>
+    </linearGradient>
+    <radialGradient id="f-glow">
+      <stop offset="0%" stop-color="#42D1E5" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#191F4C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="f-clip">
+      <rect width="1280" height="200" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#f-clip)">
+    <rect width="1280" height="200" fill="url(#f-bg)"/>
+
+    <circle cx="1090" cy="100" r="190" fill="url(#f-glow)">
+      <animate attributeName="r" values="170;210;170" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated flowing aurora waves -->
+    <g fill="none" stroke-width="2">
+      <path d="M780 150 Q 940 50 1100 150 T 1340 150" stroke="#42D1E5" stroke-opacity="0.45">
+        <animate attributeName="d" values="M780 150 Q 940 50 1100 150 T 1340 150;M780 135 Q 940 185 1100 110 T 1340 140;M780 150 Q 940 50 1100 150 T 1340 150" dur="8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M810 164 Q 970 90 1130 164 T 1360 164" stroke="#B0214F" stroke-opacity="0.4">
+        <animate attributeName="d" values="M810 164 Q 970 90 1130 164 T 1360 164;M810 142 Q 970 180 1130 120 T 1360 155;M810 164 Q 970 90 1130 164 T 1360 164" dur="10s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Rotating subtle emblem -->
+    <g transform="translate(1070, 88)">
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#B7A762" stroke-width="1.3" stroke-dasharray="5 8" opacity="0.7">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="6" fill="#42D1E5">
+        <animate attributeName="r" values="5;8;5" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="58" y="58" fill="#42D1E5" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="3.5">TERIMA KASIH SUDAH MAMPIR</text>
+    <text x="58" y="106" fill="#FFFFFF" font-family="'Inter',sans-serif" font-size="30" font-weight="800">Hidup itu kanvas — coret dengan karya.</text>
+    <text x="58" y="142" fill="#DED2D6" font-family="'Inter',sans-serif" font-size="15">Terbuka buat ngobrol soal Linux, AI imaging, desain, atau proyek seru lainnya.</text>
+    <text x="58" y="172" fill="#B7A762" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="1.5">🌐 mikhayl.my.id  ·  github.com/Mikhayl-05</text>
+
+    <text x="1220" y="172" fill="#B7A762" font-family="Georgia,serif" font-size="18" font-style="italic" text-anchor="end">— Mikhayl</text>
+
+    <rect x="0.75" y="0.75" width="1278.5" height="198.5" rx="21.5" fill="none" stroke="#5B95B5" stroke-opacity="0.3" stroke-width="1.5"/>
+  </g>
+</svg>

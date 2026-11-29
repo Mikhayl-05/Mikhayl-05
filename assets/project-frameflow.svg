@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-label="FrameFlow: AI frame interpolation"><defs><linearGradient id="bg"><stop stop-color="#191F4C"/><stop offset="1" stop-color="#2A4C6A"/></linearGradient></defs><rect width="640" height="280" rx="20" fill="url(#bg)"/><rect x="358" y="77" width="67" height="92" rx="7" fill="#367DA7" stroke="#5B95B5" stroke-width="2"/><rect x="410" y="59" width="67" height="92" rx="7" fill="#2A4C6A" stroke="#5B95B5" stroke-width="2"/><rect x="462" y="77" width="67" height="92" rx="7" fill="#367DA7" stroke="#5B95B5" stroke-width="2"/><path d="M373 142l15-23 20 20m18-4l17-27 18 24m17 8l18-26 17 22" stroke="#DED2D6" fill="none" stroke-width="3"/><path d="M358 197h200m-15-12l15 12-15 12" fill="none" stroke="#42D1E5" stroke-width="3"/><circle cx="382" cy="230" r="5" fill="#B7A762"/><circle cx="452" cy="230" r="5" fill="#B7A762"/><circle cx="522" cy="230" r="5" fill="#B7A762"/><text x="38" y="75" fill="#5B95B5" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3">MIKHAYL / SELECTED WORK</text><text x="36" y="153" fill="white" font-family="Arial" font-size="31" font-weight="800">FRAMEFLOW</text><text x="38" y="184" fill="#DED2D6" font-family="Arial" font-size="15">AI frame interpolation · RIFE</text><path d="M38 216h235" stroke="#5B95B5" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="FrameFlow: AI Video Frame Interpolation">
+  <defs>
+    <linearGradient id="ff-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191F4C"/>
+      <stop offset="100%" stop-color="#2A4C6A"/>
+    </linearGradient>
+    <clipPath id="ff-clip">
+      <rect width="640" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ff-clip)">
+    <rect width="640" height="300" fill="url(#ff-bg)"/>
+
+    <!-- Video Frames Stack + Animated Interpolated Frame -->
+    <g transform="translate(352, 54)">
+      <!-- Keyframe 1 -->
+      <rect x="10" y="24" width="70" height="98" rx="8" fill="#2A4C6A" stroke="#5B95B5" stroke-width="2"/>
+      <path d="M22 92l16-24 22 22" fill="none" stroke="#DED2D6" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Keyframe 2 -->
+      <rect x="148" y="24" width="70" height="98" rx="8" fill="#2A4C6A" stroke="#5B95B5" stroke-width="2"/>
+      <path d="M160 92l18-26 20 24" fill="none" stroke="#DED2D6" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Interpolated AI Ghost Frame Sliding Smoothly -->
+      <g>
+        <rect x="79" y="8" width="70" height="98" rx="8" fill="#367DA7" fill-opacity="0.92" stroke="#42D1E5" stroke-width="2.2"/>
+        <path d="M91 76l18-28 20 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="translate" values="-28 0; 28 0; -28 0" dur="3.4s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Timeline Arrow & Playhead -->
+      <line x1="12" y1="148" x2="218" y2="148" stroke="#42D1E5" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="30" cy="148" r="5" fill="#B7A762"/>
+      <circle cx="115" cy="148" r="5" fill="#B7A762"/>
+      <circle cx="200" cy="148" r="5" fill="#B7A762"/>
+      <!-- Moving Playhead -->
+      <circle cx="30" cy="148" r="8" fill="none" stroke="#B0214F" stroke-width="2.5">
+        <animate attributeName="cx" values="30;200;30" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="468" y="242" fill="#5B95B5" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.8">24 FPS ➔ 60 / 120 FPS</text>
+
+    <!-- Text Content -->
+    <rect x="38" y="42" width="174" height="24" rx="12" fill="#191F4C" stroke="#5B95B5" stroke-opacity="0.7"/>
+    <circle cx="53" cy="54" r="3.5" fill="#5B95B5">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="65" y="58" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">VIDEO AI · RIFE</text>
+
+    <text x="38" y="122" fill="#FFFFFF" font-family="'Inter',sans-serif" font-size="32" font-weight="800">FRAMEFLOW</text>
+    <text x="38" y="160" fill="#DED2D6" font-family="'Inter',sans-serif" font-size="14">AI Video Frame Interpolation + FFmpeg</text>
+
+    <rect x="38" y="210" width="245" height="4" rx="2" fill="#191F4C"/>
+    <rect x="38" y="210" width="160" height="4" rx="2" fill="#5B95B5">
+      <animate attributeName="width" values="70;245;70" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="38" y="246" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="11.5">Python · CUDA · CustomTkinter · FFmpeg</text>
+    <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.5" fill="none" stroke="#5B95B5" stroke-opacity="0.36" stroke-width="1.5"/>
+  </g>
+</svg>

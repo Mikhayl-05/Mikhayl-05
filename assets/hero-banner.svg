@@ -1,1 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="t d"><title id="t">Mikhayl — Creative Developer and Digital Creator</title><desc id="d">Midnight navy and ocean blue abstract technology banner.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#191F4C"/><stop offset=".62" stop-color="#2A4C6A"/><stop offset="1" stop-color="#367DA7"/></linearGradient><radialGradient id="gl"><stop stop-color="#42D1E5" stop-opacity=".28"/><stop offset="1" stop-color="#42D1E5" stop-opacity="0"/></radialGradient></defs><rect width="1280" height="380" rx="26" fill="url(#bg)"/><circle cx="1040" cy="170" r="260" fill="url(#gl)"/><g stroke="#DED2D6" stroke-opacity=".1"><path d="M0 76H1280M0 152H1280M0 228H1280M0 304H1280"/><path d="M80 0V380M160 0V380M240 0V380M320 0V380M400 0V380M480 0V380M560 0V380M640 0V380M720 0V380M800 0V380M880 0V380M960 0V380M1040 0V380M1120 0V380M1200 0V380"/></g><g fill="none" stroke="#42D1E5" opacity=".48"><ellipse cx="1020" cy="180" rx="205" ry="92" transform="rotate(-27 1020 180)" stroke-width="2"/><ellipse cx="1020" cy="180" rx="156" ry="142" transform="rotate(30 1020 180)"/><circle cx="1020" cy="180" r="66"/></g><path d="M86 78v228" stroke="#42D1E5" stroke-width="4" stroke-linecap="round"/><text x="120" y="112" fill="#42D1E5" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">CREATIVE DEVELOPER  /  DIGITAL CREATOR</text><text x="116" y="214" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="91" font-weight="800" letter-spacing="2">MIKHAYL</text><text x="122" y="263" fill="#DED2D6" font-family="Arial,sans-serif" font-size="23">Mengubah rasa ingin tahu menjadi pengalaman digital.</text><text x="122" y="315" fill="#DED2D6" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">BUILD  ·  EXPLORE  ·  CREATE</text><circle cx="1190" cy="77" r="6" fill="#B7A762"/><circle cx="875" cy="276" r="5" fill="#B0214F"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Mikhayl — Keturunan Jauh Atlas · Creative Developer</title>
+  <desc id="hero-desc">Banner hero modern minimalis dengan palet navy, ocean blue, aqua, crimson, dan gold serta animasi orbit Atlas dan scanline.</desc>
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191F4C"/>
+      <stop offset="55%" stop-color="#1f3159"/>
+      <stop offset="100%" stop-color="#2A4C6A"/>
+    </linearGradient>
+    <radialGradient id="aqua-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#42D1E5" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#367DA7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#191F4C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crimson-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B0214F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#191F4C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#42D1E5"/>
+      <stop offset="50%" stop-color="#B7A762"/>
+      <stop offset="100%" stop-color="#B0214F"/>
+    </linearGradient>
+    <linearGradient id="rail-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#42D1E5" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#42D1E5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#B0214F" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="scanline-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#42D1E5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#42D1E5" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#42D1E5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect width="1280" height="420" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Base canvas -->
+    <rect width="1280" height="420" fill="url(#hero-bg)"/>
+
+    <!-- Minimalist architectural grid -->
+    <g stroke="#DED2D6" stroke-opacity="0.06" stroke-width="1">
+      <path d="M0 70H1280M0 140H1280M0 210H1280M0 280H1280M0 350H1280"/>
+      <path d="M80 0V420M160 0V420M240 0V420M320 0V420M400 0V420M480 0V420M560 0V420M640 0V420M720 0V420M800 0V420M880 0V420M960 0V420M1040 0V420M1120 0V420M1200 0V420"/>
+    </g>
+
+    <!-- Breathing ambient glows -->
+    <circle cx="990" cy="210" r="270" fill="url(#aqua-glow)">
+      <animate attributeName="r" values="250;295;250" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="190" cy="340" r="220" fill="url(#crimson-glow)">
+      <animate attributeName="r" values="200;245;200" dur="9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle moving scanline -->
+    <rect x="0" y="-40" width="1280" height="42" fill="url(#scanline-grad)">
+      <animate attributeName="y" values="-45;430" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top HUD metadata bar -->
+    <g transform="translate(84, 48)">
+      <rect x="0" y="0" width="236" height="28" rx="14" fill="#191F4C" fill-opacity="0.8" stroke="#367DA7" stroke-opacity="0.6"/>
+      <circle cx="18" cy="14" r="4" fill="#42D1E5">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18" fill="#DED2D6" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="11.5" letter-spacing="1.8">ATLAS.LINEAGE // ID-JKT</text>
+
+      <rect x="250" y="0" width="154" height="28" rx="14" fill="#2A4C6A" fill-opacity="0.55" stroke="#5B95B5" stroke-opacity="0.45"/>
+      <circle cx="268" cy="14" r="3.5" fill="#B7A762"/>
+      <text x="281" y="18" fill="#B7A762" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="11.5" letter-spacing="1.5">MIKHAYL.MY.ID</text>
+    </g>
+
+    <!-- Left glowing indicator rail + traveling data spark -->
+    <line x1="84" y1="108" x2="84" y2="338" stroke="url(#rail-grad)" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="84" cy="120" r="4.5" fill="#42D1E5">
+      <animate attributeName="cy" values="112;332;112" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#42D1E5;#B7A762;#B0214F;#42D1E5" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Main Typography -->
+    <text x="114" y="136" fill="#42D1E5" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="14" font-weight="700" letter-spacing="4.5">
+      PELAJAR · CREATIVE DEVELOPER · DIGITAL CREATOR
+    </text>
+
+    <text x="112" y="226" fill="#FFFFFF" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="88" font-weight="800" letter-spacing="3">
+      MIKHAYL
+    </text>
+
+    <!-- Animated gradient underline -->
+    <rect x="114" y="244" width="380" height="3.5" rx="2" fill="url(#accent-bar)">
+      <animate attributeName="width" values="280;420;280" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="114" y="286" fill="#DED2D6" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="20" font-weight="400">
+      Bukan memikul langit seperti Atlas — tapi memikul rasa penasaran.
+    </text>
+
+    <!-- Minimalist bottom tags -->
+    <g transform="translate(114, 314)" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="12" letter-spacing="2">
+      <rect x="0" y="0" width="96" height="26" rx="6" fill="#191F4C" stroke="#367DA7" stroke-opacity="0.7"/>
+      <text x="48" y="17" fill="#5B95B5" text-anchor="middle">LINUX</text>
+
+      <rect x="108" y="0" width="112" height="26" rx="6" fill="#191F4C" stroke="#42D1E5" stroke-opacity="0.6"/>
+      <text x="164" y="17" fill="#42D1E5" text-anchor="middle">DESAIN</text>
+
+      <rect x="232" y="0" width="124" height="26" rx="6" fill="#191F4C" stroke="#B7A762" stroke-opacity="0.6"/>
+      <text x="294" y="17" fill="#B7A762" text-anchor="middle">AI &amp; MEDIA</text>
+
+      <rect x="368" y="0" width="144" height="26" rx="6" fill="#191F4C" stroke="#B0214F" stroke-opacity="0.75"/>
+      <text x="440" y="17" fill="#DED2D6" text-anchor="middle">KANVAS HIDUP</text>
+    </g>
+
+    <!-- Animated Atlas Astrolabe / Celestial Canvas on Right -->
+    <g transform="translate(1015, 210)">
+      <!-- Outer dashed orbit -->
+      <g>
+        <circle cx="0" cy="0" r="154" fill="none" stroke="#5B95B5" stroke-width="1.2" stroke-dasharray="4 10" opacity="0.5"/>
+        <circle cx="154" cy="0" r="4.5" fill="#B7A762"/>
+        <circle cx="-154" cy="0" r="3.5" fill="#42D1E5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Middle tilted ellipse 1 -->
+      <g transform="rotate(-24)">
+        <ellipse cx="0" cy="0" rx="136" ry="62" fill="none" stroke="#42D1E5" stroke-width="1.8" opacity="0.75"/>
+        <circle cx="136" cy="0" r="5" fill="#B0214F">
+          <animate attributeName="r" values="4;6.5;4" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <animateTransform attributeName="transform" type="rotate" from="-24 0 0" to="336 0 0" dur="18s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Middle tilted ellipse 2 -->
+      <g transform="rotate(34)">
+        <ellipse cx="0" cy="0" rx="116" ry="52" fill="none" stroke="#B7A762" stroke-width="1.4" stroke-dasharray="14 6" opacity="0.65"/>
+        <circle cx="-116" cy="0" r="4" fill="#42D1E5"/>
+        <animateTransform attributeName="transform" type="rotate" from="34 0 0" to="-326 0 0" dur="22s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Inner compass ring -->
+      <g>
+        <circle cx="0" cy="0" r="76" fill="#191F4C" fill-opacity="0.55" stroke="#367DA7" stroke-width="1.5"/>
+        <path d="M0 -86V-66M0 66V86M-86 0H-66M66 0H86" stroke="#42D1E5" stroke-width="2" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="36s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Central Atlas Diamond Core (the Canvas) -->
+      <polygon points="0,-40 40,0 0,40 -40,0" fill="#2A4C6A" stroke="#42D1E5" stroke-width="2">
+        <animate attributeName="stroke" values="#42D1E5;#B7A762;#B0214F;#42D1E5" dur="6s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="0,-22 22,0 0,22 -22,0" fill="#191F4C" stroke="#B7A762" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="6" fill="#42D1E5">
+        <animate attributeName="r" values="5;8;5" dur="2.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Twinkling star accents -->
+    <g fill="#B7A762">
+      <path d="M770 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3z">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="1212" cy="72" r="3" fill="#42D1E5">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="834" cy="348" r="3.5" fill="#B0214F">
+        <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1196" cy="336" r="2.5" fill="#DED2D6">
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="25.5" fill="none" stroke="#5B95B5" stroke-opacity="0.28" stroke-width="1.5"/>
+  </g>
+</svg>

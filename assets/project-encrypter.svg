@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-label="Encrypter: AES-GCM browser cryptography"><defs><linearGradient id="bg"><stop stop-color="#191F4C"/><stop offset="1" stop-color="#2A4C6A"/></linearGradient></defs><rect width="640" height="280" rx="20" fill="url(#bg)"/><rect x="368" y="100" width="184" height="108" rx="12" fill="#111831" stroke="#B7A762" stroke-width="2"/><path d="M414 105v-23a46 46 0 0192 0v23" fill="none" stroke="#42D1E5" stroke-width="9" stroke-linecap="round"/><rect x="402" y="111" width="116" height="79" rx="9" fill="#367DA7"/><circle cx="460" cy="145" r="12" fill="#191F4C"/><path d="M460 157v17" stroke="#191F4C" stroke-width="7" stroke-linecap="round"/><path d="M377 230h170m-14-12l14 12-14 12" stroke="#B7A762" stroke-width="3" fill="none"/><text x="38" y="75" fill="#B7A762" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3">MIKHAYL / SELECTED WORK</text><text x="36" y="153" fill="white" font-family="Arial" font-size="31" font-weight="800">ENCRYPTER</text><text x="38" y="184" fill="#DED2D6" font-family="Arial" font-size="15">Browser cryptography · AES-GCM</text><path d="M38 216h235" stroke="#B7A762" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Mikhayl Encrypter: AES-256-GCM Browser Cryptography">
+  <defs>
+    <linearGradient id="en-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191F4C"/>
+      <stop offset="100%" stop-color="#2A4C6A"/>
+    </linearGradient>
+    <clipPath id="en-clip">
+      <rect width="640" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#en-clip)">
+    <rect width="640" height="300" fill="url(#en-bg)"/>
+
+    <!-- Rotating Cipher Shield + Vault Lock -->
+    <g transform="translate(468, 138)">
+      <!-- Rotating outer cipher dial -->
+      <circle cx="0" cy="0" r="88" fill="none" stroke="#42D1E5" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="74" fill="none" stroke="#B7A762" stroke-width="1.2" stroke-dasharray="14 8" opacity="0.5">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="16s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Padlock Shackle -->
+      <path d="M-28 -18v-18a28 28 0 0 1 56 0v18" fill="none" stroke="#42D1E5" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Padlock Body -->
+      <rect x="-46" y="-12" width="92" height="64" rx="11" fill="#131838" stroke="#B7A762" stroke-width="2.2"/>
+      <rect x="-36" y="-2" width="72" height="44" rx="7" fill="#367DA7"/>
+      <!-- Pulsing Keyhole -->
+      <circle cx="0" cy="15" r="8.5" fill="#191F4C">
+        <animate attributeName="fill" values="#191F4C;#42D1E5;#191F4C" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M0 22v12" stroke="#191F4C" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <text x="468" y="252" fill="#B7A762" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">AES-256-GCM · PBKDF2</text>
+
+    <!-- Text Content -->
+    <rect x="38" y="42" width="166" height="24" rx="12" fill="#191F4C" stroke="#B7A762" stroke-opacity="0.7"/>
+    <circle cx="53" cy="54" r="3.5" fill="#B7A762">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="65" y="58" fill="#B7A762" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">KRIPTOGRAFI</text>
+
+    <text x="38" y="122" fill="#FFFFFF" font-family="'Inter',sans-serif" font-size="32" font-weight="800">ENCRYPTER</text>
+    <text x="38" y="160" fill="#DED2D6" font-family="'Inter',sans-serif" font-size="14">Enkripsi AES-GCM &amp; Sandi Klasik di Browser</text>
+
+    <rect x="38" y="210" width="245" height="4" rx="2" fill="#191F4C"/>
+    <rect x="38" y="210" width="210" height="4" rx="2" fill="#B7A762">
+      <animate attributeName="width" values="110;245;110" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="38" y="246" fill="#5B95B5" font-family="'JetBrains Mono',monospace" font-size="11.5">React · TypeScript · Web Crypto API</text>
+    <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.5" fill="none" stroke="#B7A762" stroke-opacity="0.34" stroke-width="1.5"/>
+  </g>
+</svg>

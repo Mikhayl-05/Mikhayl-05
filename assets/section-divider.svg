@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="34" viewBox="0 0 1280 34"><defs><linearGradient id="g"><stop stop-color="#42D1E5" stop-opacity="0"/><stop offset=".5" stop-color="#42D1E5"/><stop offset=".7" stop-color="#B7A762"/><stop offset="1" stop-color="#42D1E5" stop-opacity="0"/></linearGradient></defs><path d="M0 17H1280" stroke="url(#g)" stroke-width="2"/><path d="M618 17l22-10 22 10-22 10z" fill="#191F4C" stroke="#42D1E5"/><circle cx="640" cy="17" r="3" fill="#B7A762"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="44" viewBox="0 0 1280 44" role="img" aria-label="Animated minimalist divider">
+  <defs>
+    <linearGradient id="div-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#191F4C" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#367DA7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#42D1E5" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#B0214F" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#191F4C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pulse-orb">
+      <stop offset="0%" stop-color="#42D1E5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#42D1E5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <line x1="20" y1="22" x2="1260" y2="22" stroke="url(#div-line)" stroke-width="1.8"/>
+
+  <!-- Left & right traveling light pulses -->
+  <circle cx="140" cy="22" r="5" fill="url(#pulse-orb)">
+    <animate attributeName="cx" values="120;610;120" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1140" cy="22" r="5" fill="url(#pulse-orb)">
+    <animate attributeName="cx" values="1160;670;1160" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Center rotating geometric emblem -->
+  <g transform="translate(640, 22)">
+    <polygon points="0,-13 13,0 0,13 -13,0" fill="#191F4C" stroke="#42D1E5" stroke-width="1.8">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="3.5" fill="#B7A762">
+      <animate attributeName="fill" values="#B7A762;#B0214F;#42D1E5;#B7A762" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
