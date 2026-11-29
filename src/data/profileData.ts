@@ -1,5 +1,5 @@
 import heroBanner from '../../assets/hero-banner.svg';
-import animeMascot from '../../assets/anime-mascot.svg';
+import animeMascot from '../../assets/mikhayl-photo.png';
 import sectionDivider from '../../assets/section-divider.svg';
 import footerBanner from '../../assets/footer-banner.svg';
 import projectAncientMerchant from '../../assets/project-ancient-merchant.svg';

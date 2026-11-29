@@ -40,7 +40,9 @@
       </blockquote>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="assets/anime-mascot.svg" width="100%" alt="Maskot Digital Creator Mikhayl">
+      <img src="assets/mikhayl-photo.png" width="100%" alt="Foto Profil Mikhayl">
+      <br>
+      <sub><code>MIKHAYL // JAKARTA · PELAJAR</code></sub>
     </td>
   </tr>
 </table>
@@ -79,25 +81,27 @@
 
 <table>
   <tr>
-    <td width="25%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="assets/anime-1.jpg" width="100%" alt="Visual Moodboard 01 — Crimson &amp; Glitch">
       <br>
-      <sub><b><code>01 // EKSPRESI</code></b><br>Kontras tajam &amp; energi visual.</sub>
+      <sub><b><code>01 // EKSPRESI</code></b> — Kontras tajam &amp; energi visual.</sub>
     </td>
-    <td width="25%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="assets/anime-2.jpg" width="100%" alt="Visual Moodboard 02 — Bold Lineart">
       <br>
-      <sub><b><code>02 // GAYA LINEART</code></b><br>Garis tegas, simpel, santai.</sub>
+      <sub><b><code>02 // GAYA LINEART</code></b> — Garis tegas, simpel, santai.</sub>
     </td>
-    <td width="25%" align="center" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
       <img src="assets/anime-3.jpg" width="100%" alt="Visual Moodboard 03 — Midnight Glow">
       <br>
-      <sub><b><code>03 // MODE MALAM</code></b><br>Teman ngulik di balik layar.</sub>
+      <sub><b><code>03 // MODE MALAM</code></b> — Teman ngulik di balik layar.</sub>
     </td>
-    <td width="25%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="assets/anime-4.jpg" width="100%" alt="Visual Moodboard 04 — Kanvas &amp; Fokus">
       <br>
-      <sub><b><code>04 // FOKUS KANVAS</code></b><br>Melihat detail dalam batasnya.</sub>
+      <sub><b><code>04 // FOKUS KANVAS</code></b> — Melihat detail dalam batasnya.</sub>
     </td>
   </tr>
 </table>
